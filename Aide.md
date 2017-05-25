@@ -60,8 +60,8 @@ Copiez l'extrait de code suivant et collez-le en HTML dans votre page Web. Votre
 > Français/Anglais: info@jevaisaider.org -  (+33) 07 68 01 72 38.
 
 ## Collaborez
-https://github.com/YoQuieroAyudar/fundraising-API-user-widget
+https://github.com/YoQuieroAyudar/fundraising-API-web-app
 
 ## Collaborez pour la traduction
-https://github.com/YoQuieroAyudar/fundraising-API-user-widget/tree/master/translations/locales
+https://github.com/YoQuieroAyudar/fundraising-API-web-app/tree/master/translations/locales
 
