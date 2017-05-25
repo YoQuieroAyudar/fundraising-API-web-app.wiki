@@ -10,4 +10,3 @@ Please choose help in your language. Help us to translate. twitter: [@IWantToHel
 To be added
 * Italian
 * Portuguese
-* Chinese ...
