@@ -65,10 +65,10 @@ Copy one of the following snippet and paste it as HTML into your web pages. Your
 > French/English speaking charity: info@jevaisaider.org -  (+33) 07 68 01 72 38.
 
 ## Collaborate
-https://github.com/YoQuieroAyudar/fundraising-API-user-widget
+https://github.com/YoQuieroAyudar/fundraising-API-web-app
 
 ## Collaborate on translation
-https://github.com/YoQuieroAyudar/fundraising-API-user-widget/tree/master/translations/locales
+https://github.com/YoQuieroAyudar/fundraising-API-web-app/tree/master/translations/locales
 
 
 
