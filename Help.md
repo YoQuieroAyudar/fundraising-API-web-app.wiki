@@ -4,7 +4,7 @@ This web-app is designed to a compact web-component, to be easily integrated/per
 
 ## Demo ##
 Click on this link for the demo of the web-based donation collection application for non-profit organizations
-[yoquieroayudar.github.io](https://yoquieroayudar.github.io/)
+[yoquieroayudar.github.io](https://yoquieroayudar.github.io/) or get the mobile [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=en) app. Both are very similar.
 
 ## About us
 We are the French non-profit charity registration number W922010775  [Je Vais Aider](https://jevaisaider.org/fr/contact/)
