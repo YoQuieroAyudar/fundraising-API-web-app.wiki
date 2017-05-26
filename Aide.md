@@ -38,7 +38,7 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page Web. Votr
 <!-- Method Two -->
 <div>
     <style scoped>
-        @import "https://yoquieroayudar.github.io/static/css/app.bff17df461fe2102cc0eb5faae07985f.css";
+        @import "https://yoquieroayudar.github.io/static/css/app.d74b8b4b429dff33a534d7845b9cfaaa.css";
     </style>
 
     <div id=app></div>
