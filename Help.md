@@ -68,7 +68,7 @@ Copy one of the following snippet and paste it as HTML into your web pages. Your
 https://github.com/YoQuieroAyudar/fundraising-API-web-app
 
 ## Collaborate on translation
-https://github.com/YoQuieroAyudar/fundraising-API-web-app/tree/master/translations/locales
+https://github.com/YoQuieroAyudar/fundraising-API-web-app/tree/master/webapp/translations/locales
 
 
 
