@@ -63,5 +63,4 @@ Copiez l'extrait de code suivant et collez-le en HTML dans votre page Web. Votre
 https://github.com/YoQuieroAyudar/fundraising-API-web-app
 
 ## Collaborez pour la traduction
-https://github.com/YoQuieroAyudar/fundraising-API-web-app/tree/master/translations/locales
-
+https://github.com/YoQuieroAyudar/fundraising-API-web-app/tree/master/webapp/translations/locales
