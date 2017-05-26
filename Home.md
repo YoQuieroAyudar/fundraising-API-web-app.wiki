@@ -8,5 +8,5 @@ Please choose help in your language. Help us to translate. twitter: [@IWantToHel
 * [العربية](/YoQuieroAyudar/fundraising-API-web-app/wiki/%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9)
 
 To be added
-* Italian
-* Portuguese
+* Italian. [@IoVoglioAiutare](https://twitter.com/IoVoglioAiutare?lang=it)
+* Portuguese. [@EQueroAjudar](https://twitter.com/EQueroAjudar?lang=pt)
