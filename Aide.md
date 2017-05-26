@@ -12,15 +12,15 @@ Nous sommes l´association française numéro sans but lucratif [Je Vais Aider](
 Nous sommes en train de réaliser une application web qui permet de réaliser des dons aux organismes de bienfaisance. Vous aussi, vous pouvez insérer cette application sur votre page web et collaborer à la collecte de dons ensemble.
 
 
-- Choisisez ou vous voulez faire un don: France, Belgique, Suisse, Maroc, Tunisie...  Plus de pays arrivent.
+- Choisissez où vous voulez faire un don: France, Belgique, Suisse, Maroc, Tunisie...  Plus de pays arrivent.
 - Disponible en anglais, français, espagnol et arabe. Aidez-nous à traduire dans plus de langues.
 - Donnez de 2 jusqu'à 10 euros autant de fois que vous le souhaitez à plus de 200 organismes de bienfaisance du monde ! 
 - Inscrivez-vous pour créer votre compte et confirmez avec votre email.
-- Connectez-vous ou fermer la session avec votre email et mot de passe.
+- Connectez-vous avec votre email et mot de passe.
 - Découvrez les organismes de bienfaisance, leur mission, le total des dons qu´ils ont reçus et leur compte twitter. 
-- Créditez votre portefeuille virtuel (e-Wallet) avec votre carte de crédit (Les comisions de carte de crédit s´appliquent). Votre portefeuille virtuel vous permet de transfèrer en toute sécurité de l'argent.
-- Choissisez un organisme de bienfaisance et faites un don avec votre portefeuille virtuel. Service sécurisé et sans commission.
-- Collaborez! Ce widget est Open source sur Github.
+- Créditez votre portefeuille virtuel (e-Wallet) avec votre carte de crédit (Les commissions de carte de crédit s´appliquent). Votre portefeuille virtuel vous permet de transférer en toute sécurité de l'argent.
+- Choisissez un organisme de bienfaisance et faites un don avec votre portefeuille virtuel. Service sécurisé et sans commission.
+- Collaborez! Ce widget est en Open source sur Github.
 - Collaborez! Aidez-nous à traduire ce widget.
 - Vidéo d´introduction et/ou sponsors sur la page de login.
 
@@ -29,7 +29,7 @@ Nous sommes en train de réaliser une application web qui permet de réaliser de
 [yoquieroayudar.github.io](https://yoquieroayudar.github.io/)
 
 ## Pour insérer notre application web
-Copiez l'extrait de code suivant et collez-le en HTML dans votre page Web. Votre contribution aidera beaucoup les organismes de bienfaisance avec lesquels nous collaborons.
+Copiez l'extrait de codes suivant et collez-le en HTML dans votre page Web. Votre contribution aidera beaucoup les organismes de bienfaisance avec lesquels nous collaborons.
 ```
 <!-- Method One -->
 <iframe style="min-height:505px" src="https://yoquieroayudar.github.io"></iframe>
@@ -53,7 +53,7 @@ Copiez l'extrait de code suivant et collez-le en HTML dans votre page Web. Votre
 
 - Vous êtes un organisme de bienfaisance.
 - Vous avez un compte twitter.
-- Nous sommes une association a but non lucratif #fintech. Contactez-nous pour être listé. C´est gratuit pour vous et sans aucune comission sur les dons.  
+- Nous sommes une association à but non lucratif #fintech. Contactez-nous pour être listé dans l´application. C´est gratuit pour vous et sans aucune commission sur les dons.  
 
 > Espagnol: info@microhuchasolidaria.org - WhatsApp: (+34) 644 610 680.
 > Arabe: organismes@jevaisaider.org - (+34) 602 35 56 42.
