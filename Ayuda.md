@@ -1,9 +1,9 @@
 ## Demostración
-Haga clic en este enlace para ver la demo de la aplicación web de recaudación de donativos para organizaciones sin ánimo de lucro
+Haga clic en este enlace para acceder a la aplicación web de recaudación de donativos para organizaciones sin ánimo de lucro
 [yoquieroayudar.github.io](https://yoquieroayudar.github.io/)
 
 ## La asociación
-Somos la asociación Española sin ánimo de lucro [Micro Hucha Solidaria](https://microhuchasolidaria.org/es/contacto/) registrada bajo el numero 610557.
+La actividad principal de la asociación española sin ánimo de lucro [Micro Hucha Solidaria](https://microhuchasolidaria.org/es/contacto/) registrada bajo el numero 610557es de poner a disposición de las asociaciones y fundaciones sin ánimo de lucro españolas una ayuda GRATUITA en forma de personas y medios tecnológicos para la captación de fondos #fundraising
 
 ## Dar a una organización solidaria
 - Elija un país, tiene que recargar su cuenta solidaria con su tarjeta de crédito y hacer una donación desde 2 hasta 10 euros. Usted puede dar varias veces.
