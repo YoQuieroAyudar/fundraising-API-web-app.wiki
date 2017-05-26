@@ -43,9 +43,9 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page Web. Votr
 
     <div id=app></div>
 
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/manifest.ef6fe9f9ff0180de132e.js"></script>
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/vendor.0c3af07d402594f59f73.js"></script>
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/app.195d4321254d51cd7ba9.js"></script>
+    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/manifest.557ac5b31a0ecacaf7be.js"></script>
+    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/vendor.65a4f6e1b18c7ff4887a.js"></script>
+    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/app.50d894edfecd7bfb18ff.js"></script>
 </div>
 ```
 
