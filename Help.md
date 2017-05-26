@@ -3,7 +3,7 @@ Work in progress: vueJS web app that works with # fundraising API.
 This web-app is designed to a compact web-component, to be easily integrated/personalized in a third-party website.
 
 ## Demo ##
-Click on this link for the demo of the web-based donation collection application for non-profit organizations
+Click on this link for fundraising web-app for non-profit organizations
 [yoquieroayudar.github.io](https://yoquieroayudar.github.io/) or get the mobile [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=en) app. Both are very similar.
 
 ## About us
