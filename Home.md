@@ -1,6 +1,6 @@
 Welcome to the fundraising-API-web-app wiki!
 
-Please choose help in your language. Help us to translate.
+Please choose help in your language.
 
 * [English](/YoQuieroAyudar/fundraising-API-web-app/wiki/Help).     twitter: [@IWantToHelpUK](https://twitter.com/IWantToHelpUK)
 * [Français](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide).    twitter: [@JeVaisAider](https://twitter.com/JeVaisAider?lang=fr)
