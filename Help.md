@@ -46,9 +46,9 @@ Copy one of the following snippet and paste it as HTML into your web pages. Your
 
     <div id=app></div>
 
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/manifest.6c15e1d798b08c619e45.js"></script>
+    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/manifest.6bf15d4ff240e2523eb5.js"></script>
     <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/vendor.e76ca286cbdbb1f2e3db.js"></script>
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/app.c99eeab8f3b103222006.js"></script>
+    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/app.d8f71bea90c5c4f771a2.js"></script>
 </div>
 ```
 
