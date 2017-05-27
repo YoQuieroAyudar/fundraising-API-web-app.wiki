@@ -3,7 +3,7 @@ Haga clic en este enlace para acceder a la aplicación web de recaudación de do
 [yoquieroayudar.github.io](https://yoquieroayudar.github.io/) o su versión para móvil [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=es). Son muy similares.
 
 ## La asociación
-La actividad principal de la asociación española sin ánimo de lucro [Micro Hucha Solidaria](https://microhuchasolidaria.org/es/contacto/) registrada bajo el numero 610557es de poner a disposición de las asociaciones y fundaciones sin ánimo de lucro españolas una ayuda GRATUITA en forma de personas y medios tecnológicos para la captación de fondos #fundraising
+La actividad principal de la asociación española sin ánimo de lucro [Micro Hucha Solidaria](https://microhuchasolidaria.org/es/contacto/) registrada bajo el numero 610557es de poner a disposición de las asociaciones y fundaciones sin ánimo de lucro españolas una ayuda GRATUITA en forma de personas y medios tecnológicos para la captación de donativos #fundraising
 
 ## Dar a una organización solidaria
 - Elija un país, tiene que recargar su cuenta solidaria con su tarjeta de crédito y hacer una donación desde 2 hasta 10 euros. Usted puede dar varias veces.
