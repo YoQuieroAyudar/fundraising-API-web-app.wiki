@@ -38,14 +38,14 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page Web. Votr
 <!-- Method Two -->
 <div>
     <style scoped>
-        @import "https://yoquieroayudar.github.io/static/css/app.9b8a7c552f1208a2ce3ad44c691c32ec.css";
+        @import "https://yoquieroayudar.github.io/static/css/app.cddcf106a670c84154e31f6a15bdce0d.css";
     </style>
 
     <div id=app></div>
 
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/manifest.6bf15d4ff240e2523eb5.js"></script>
+    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/manifest.c233c71165a5f6616399.js"></script>
     <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/vendor.e76ca286cbdbb1f2e3db.js"></script>
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/app.d8f71bea90c5c4f771a2.js"></script>
+    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/app.4febb39b13e076aa9859.js"></script>
 </div>
 ```
 
