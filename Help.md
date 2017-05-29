@@ -41,14 +41,14 @@ Copy one of the following snippet and paste it as HTML into your web pages. Your
 <!-- Method Two -->
 <div>
     <style scoped>
-        @import "https://yoquieroayudar.github.io/static/css/app.cddcf106a670c84154e31f6a15bdce0d.css";
+        @import "https://yoquieroayudar.github.io/static/css/app.87be09654acc4062ca46b4797d9db901.css";
     </style>
 
     <div id=app></div>
 
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/manifest.c233c71165a5f6616399.js"></script>
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/vendor.e76ca286cbdbb1f2e3db.js"></script>
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/app.4febb39b13e076aa9859.js"></script>
+    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/manifest.1a88a51a4bfd3a4a80c9.js"></script>
+    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/vendor.51e3f2402983cdc84754.js"></script>
+    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/app.df70891924f49d1d73da.js"></script>
 </div>
 ```
 
