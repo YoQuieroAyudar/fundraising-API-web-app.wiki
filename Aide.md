@@ -1,6 +1,6 @@
 ## Démo
 Cliquez sur ce lien pour visionner la démo de l´application web de collecte de dons pour des organismes à but non lucratif
-[yoquieroayudar.github.io](https://yoquieroayudar.github.io/) ou la version pour mobile [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr). Elles sont très similaires.
+[web.jevaisaider.org](http://web.jevaisaider.org/) ou la version pour mobile [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr). Elles sont très similaires.
 
 ## Notre association
 Nous sommes l´association française numéro sans but lucratif [Je Vais Aider](https://jevaisaider.org/fr/contact/) inscrite sous le numéro W922010775 
