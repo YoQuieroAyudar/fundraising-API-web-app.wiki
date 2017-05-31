@@ -4,7 +4,7 @@ This web-app is designed to a compact web-component, to be easily integrated/per
 
 ## Demo ##
 Click on this link for fundraising web-app for non-profit organizations
-[yoquieroayudar.github.io](https://yoquieroayudar.github.io/) or get the mobile [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=en) app. Both are very similar.
+[yoquieroayudar.github.io?lang=en](https://yoquieroayudar.github.io?lang=en) or get the mobile [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=en) app. Both are very similar.
 
 ## About us
 We are the French non-profit charity registration number W922010775  [Je Vais Aider](https://jevaisaider.org/fr/contact/)
@@ -29,13 +29,13 @@ We are creating a web application that makes it possible to make donations to ch
 
 ![](https://microhuchasolidaria.org/wp-content/uploads/2017/04/fundraising-widget-1-1.png)
 
-[yoquieroayudar.github.io](https://yoquieroayudar.github.io/)
+[yoquieroayudar.github.io?lang=en](https://yoquieroayudar.github.io?lang=en)
 
 ## Copy/Paste the following web application snippet into your web pages ##
 Copy one of the following snippet and paste it as HTML into your web pages. Your contribution will help a lot the charities we collaborate with as we'll get more donors all together for the world charities.
 ```
 <!-- Method One -->
-<iframe style="min-height:505px" src="https://yoquieroayudar.github.io"></iframe>
+<iframe style="min-height:505px" src="https://yoquieroayudar.github.io?lang=en"></iframe>
 ```
 ```
 <!-- Method Two -->
