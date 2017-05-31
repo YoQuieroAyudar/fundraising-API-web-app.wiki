@@ -4,7 +4,7 @@ This web-app is designed to a compact web-component, to be easily integrated/per
 
 ## Demo ##
 Click on this link for fundraising web-app for non-profit organizations
-[yoquieroayudar.github.io?lang=en](https://yoquieroayudar.github.io?lang=en) or get the mobile [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=en) app. Both are very similar.
+[web.iwanttohelp.org.uk](http://web.iwanttohelp.org.uk) or get the mobile [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=en) app. Both are very similar.
 
 ## About us
 We are the French non-profit charity registration number W922010775  [Je Vais Aider](https://jevaisaider.org/fr/contact/)
@@ -37,22 +37,6 @@ Copy one of the following snippet and paste it as HTML into your web pages. Your
 <!-- Method One -->
 <iframe style="min-height:505px" src="https://yoquieroayudar.github.io?lang=en"></iframe>
 ```
-```
-<!-- Method Two -->
-<div>
-    <style scoped>
-        @import "https://yoquieroayudar.github.io/static/css/app.87be09654acc4062ca46b4797d9db901.css";
-    </style>
-
-    <div id=app></div>
-
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/manifest.1a88a51a4bfd3a4a80c9.js"></script>
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/vendor.51e3f2402983cdc84754.js"></script>
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/app.df70891924f49d1d73da.js"></script>
-</div>
-```
-
-
 
 ## For nonprofit charities ##
 
