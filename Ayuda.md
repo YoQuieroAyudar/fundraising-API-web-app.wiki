@@ -25,13 +25,13 @@ Actualmente estamos desarollando una aplicación web que permite hacer donativos
 
 ![](https://microhuchasolidaria.org/wp-content/uploads/2017/04/fundraising-widget-1-1.png)
 
-[yoquieroayudar.github.io](https://yoquieroayudar.github.io/)
+[web.microhuchasolidaria.org](http://web.microhuchasolidaria.org)
 
 ## Para insertar nuestra aplicación web
 Copia el siguiente fragmento de código y pegar el código HTML en su página web o blog. Su contribución ayudará a muchas organizaciones benéficas con las que colaboramos.
 ```
 <!-- Method One -->
-<iframe style="min-height:505px" src="https://yoquieroayudar.github.io"></iframe>
+<iframe style="min-height:505px" src="https://yoquieroayudar.github.io?lang=es"></iframe>
 ```
 ```
 <!-- Method Two -->
