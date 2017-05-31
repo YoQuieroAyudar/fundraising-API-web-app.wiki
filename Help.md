@@ -29,7 +29,7 @@ We are creating a web application that makes it possible to make donations to ch
 
 ![](https://microhuchasolidaria.org/wp-content/uploads/2017/04/fundraising-widget-1-1.png)
 
-[yoquieroayudar.github.io?lang=en](https://yoquieroayudar.github.io?lang=en)
+[web.iwanttohelp.org.uk](http://web.iwanttohelp.org.uk)
 
 ## Copy/Paste the following web application snippet into your web pages ##
 Copy one of the following snippet and paste it as HTML into your web pages. Your contribution will help a lot the charities we collaborate with as we'll get more donors all together for the world charities.
