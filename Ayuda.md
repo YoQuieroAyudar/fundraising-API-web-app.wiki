@@ -33,20 +33,6 @@ Copia el siguiente fragmento de código y pegar el código HTML en su página we
 <!-- Method One -->
 <iframe style="min-height:505px" src="https://yoquieroayudar.github.io?lang=es"></iframe>
 ```
-```
-<!-- Method Two -->
-<div>
-    <style scoped>
-        @import "https://yoquieroayudar.github.io/static/css/app.87be09654acc4062ca46b4797d9db901.css";
-    </style>
-
-    <div id=app></div>
-
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/manifest.1a88a51a4bfd3a4a80c9.js"></script>
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/vendor.51e3f2402983cdc84754.js"></script>
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/app.df70891924f49d1d73da.js"></script>
-</div>
-```
 
 ## Para los organismos solidarios
 
