@@ -26,7 +26,7 @@ Nous sommes en train de réaliser une application web qui permet de réaliser de
 
 ![](https://microhuchasolidaria.org/wp-content/uploads/2017/04/fundraising-widget-1-1.png)
 
-[yoquieroayudar.github.io?lang=fr](https://yoquieroayudar.github.io?lang=fr)
+[web.jevaisaider.org](http://web.jevaisaider.org)
 
 ## Pour insérer notre application web
 Copiez l'extrait de codes suivant et collez-le en HTML dans votre page Web. Votre contribution aidera beaucoup les organismes de bienfaisance avec lesquels nous collaborons.
