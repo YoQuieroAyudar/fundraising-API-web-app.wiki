@@ -9,11 +9,11 @@ Nous sommes l´association française numéro sans but lucratif [Je Vais Aider](
 Vous pouvez créer un compte  comme utilisateur pour faire un don à un organisme solidaire ou comme établissement solidaire pour aider notre association. Dans les deux cas, vous devrez valider votre compte par email. 
 
 ## Créer un compte comme établissement 
-Vous pouvez créer un compte  comme établissement solidaire pour aider notre association puis le valider par email.
-Un établissement solidaire aide notre association et paye un abonnement  mensuel de 10 euros et est présent dans une carte des établissements solidaires.
+Vous pouvez créer un compte  comme établissement solidaire pour aider notre association. L´application va vous demander de confirmer l´adresse de votre établissement pour pouvoir la positionner sur une carte puis vous vous devrez valider votre compte par email.
+Un établissement solidaire aide notre association et paye un abonnement  mensuel de 10 euros + frais de gestion de carte bancaire + TVA et est présent dans la carte des établissements solidaires. Vous recevrez une facture par email.
 
 ## Faites un don à un organisme solidaire
-- Choisissez un pays francophone, rechargez votre compte solidaire avec votre carte de crédit puis faites un don de 2 à 10 euros. Vous pouvez donner plusieurs fois.
+Après avoir créé et validé votre compte, choisissez un pays francophone, rechargez votre compte solidaire avec votre carte de crédit puis faites un don de 2 à 10 euros. Vous pouvez donner plusieurs fois.
 
 ## Ajouter l´application web de collecte de dons pour des organismes à but non lucratif à votre site web en quelques secondes !
 Nous sommes en train de réaliser une application web qui permet de réaliser des dons aux organismes de bienfaisance. Vous aussi, vous pouvez insérer cette application sur votre page web et collaborer à la collecte de dons ensemble.
@@ -41,21 +41,6 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page Web. Votr
 <!-- Method One -->
 <iframe style="min-height:505px" src="https://yoquieroayudar.github.io?lang=fr"></iframe>
 ```
-```
-<!-- Method Two -->
-<div>
-    <style scoped>
-        @import "https://yoquieroayudar.github.io/static/css/app.87be09654acc4062ca46b4797d9db901.css";
-    </style>
-
-    <div id=app></div>
-
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/manifest.1a88a51a4bfd3a4a80c9.js"></script>
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/vendor.51e3f2402983cdc84754.js"></script>
-    <script type=text/javascript src="https://yoquieroayudar.github.io/static/js/app.df70891924f49d1d73da.js"></script>
-</div>
-```
-
 ## Pour les organismes de bienfaisance
 
 - Vous êtes un organisme de bienfaisance.
