@@ -6,7 +6,7 @@ Cliquez sur ce lien pour visionner la démo de l´application web de collecte de
 Nous sommes l´association française numéro sans but lucratif [Je Vais Aider](https://jevaisaider.org/fr/contact/) inscrite sous le numéro W922010775. 
 
 ## Déclaration à la préfecture des Hauts-de-Seine.
-JE VAIS AIDER (JEVAISAIDER).
+ASSOCIATION JE VAIS AIDER (JEVAISAIDER).
 Objet : contribuer à la collecte de micro-dons pour d'autres associations sans but lucratif et fondations, en
 favorisant le concours actif des personnes qui vont réaliser les micro-dons au travers d'une application
 informatique (les ressources annuelles sont liées aux cotisations des membres actifs et aux prestations
