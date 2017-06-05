@@ -10,7 +10,7 @@ Vous pouvez créer un compte  comme utilisateur pour faire un don à un organism
 
 ## Créer un compte comme établissement 
 Vous pouvez créer un compte  comme établissement solidaire pour aider notre association. L´application va vous demander de confirmer l´adresse de votre établissement pour pouvoir la positionner sur une carte puis vous vous devrez valider votre compte par email.
-Un établissement solidaire aide notre association et paye un abonnement  mensuel de 10 euros + frais de gestion de carte bancaire + TVA et est présent dans la carte des établissements solidaires. Vous recevrez une facture par email.
+Un établissement solidaire aide notre association et paye un abonnement  mensuel de 10 euros + frais de gestion de carte bancaire + TVA et est présent dans la carte des établissements solidaires visible par tous les utlisateurs. Vous recevrez une facture par email.
 
 ## Faites un don à un organisme solidaire
 Après avoir créé et validé votre compte, choisissez un pays francophone, rechargez votre compte solidaire avec votre carte de crédit puis faites un don de 2 à 10 euros. Vous pouvez donner plusieurs fois.
