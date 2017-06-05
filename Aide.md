@@ -26,6 +26,9 @@ Un établissement solidaire aide notre association et paye un abonnement  mensue
 ## Faites un don à un organisme solidaire
 Après avoir créé et validé votre compte, choisissez un pays francophone, rechargez votre compte solidaire avec votre carte de crédit puis faites un don de 2 à 10 euros. Vous pouvez donner plusieurs fois.
 
+## Donnez en toute sécurité
+Tous nos paiements sont gérés et sécurisés par la société Mangopay. 59 boulevard Royal L-2449 Luxembourg.
+
 ## Demandez votre certificat fiscal
 En France, comme résident fiscal français, votre don à une association ou une fondation bénéficiaire peut faire l’objet d’une réduction d’impôt allant de 66 à 75 % du montant de votre don. Avec l´application pour mobile, vous pouvez demandez à l´organisme solidaire auquel vous avez fais un don votre certificat fiscal.
 
