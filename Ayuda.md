@@ -5,11 +5,14 @@ Haga clic en este enlace para acceder a la aplicación web de recaudación de do
 ## La asociación
 La actividad principal de la asociación española sin ánimo de lucro [Micro Hucha Solidaria](https://microhuchasolidaria.org/es/contacto/) registrada bajo el numero 610557es de poner a disposición de las asociaciones y fundaciones sin ánimo de lucro españolas una ayuda GRATUITA en forma de personas y medios tecnológicos para la captación de donativos #fundraising
 
+## Dar de forma segura
+Todos nuestros pagos son gestionados y asegurados por la empresa Mangopay. 59 boulevard Royal L-2449 Luxembourg. Mangopay es una entidad de dinero electrónico aprobada por el regulador del sector financiero (CSSF). Podemos activar el modo 3-D con el envío de un mensaje de texto, protocolo desarrollado por Visa y MasterCard con el fin de limitar los riesgos de fraude en Internet para ciertos pagos.
+
 ## Dar a una organización solidaria
 - Elija un país, tiene que recargar su cuenta solidaria con su tarjeta de crédito y hacer una donación desde 2 hasta 10 euros. Usted puede dar varias veces.
 
 ## Añadir la aplicación web de recaudación de fondos para organizaciones no lucrativas a su sitio web en cuestión de segundos !
-Actualmente estamos desarollando una aplicación web que permite hacer donativos online a organizaciones benéficas. Usted también puede poner esta aplicación en su página web o su blog y colaborar juntos en la recogida de donativos.
+Actualmente estamos desarrollando una aplicación web que permite hacer donativos online a organizaciones benéficas. Usted también puede poner esta aplicación en su página web o su blog y colaborar juntos en la recogida de donativos.
 
 - Elija el país donde desea donar: Francia, Bélgica, Suiza, Marruecos, Túnez ... Más países llegaran.
 - Disponible en Inglés, francés, español y árabe. Ayúdanos a traducir en más idiomas.
