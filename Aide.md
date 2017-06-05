@@ -29,7 +29,7 @@ Après avoir créé et validé votre compte, choisissez un pays francophone, rec
 ## Donnez en toute sécurité
 Tous nos paiements sont gérés et sécurisés par la société Mangopay. 59 boulevard Royal L-2449 Luxembourg.
 Mangopay approved as an electronic money institution by the Financial Sector Regulator (CSSF).
-Nous pouvons activer le mode 3-D Secure  développé par Visa et MasterCard limitant les risques de fraude sur Internet pour certains paiements.
+Nous pouvons activer le mode 3-D Secure  avec l´envoi d´un SMS développé par Visa et MasterCard limitant les risques de fraude sur Internet pour certains paiements.
 
 ## Demandez votre certificat fiscal
 En France, comme résident fiscal français, votre don à une association ou une fondation bénéficiaire peut faire l’objet d’une réduction d’impôt allant de 66 à 75 % du montant de votre don. Avec l´application pour mobile, vous pouvez demandez à l´organisme solidaire auquel vous avez fais un don votre certificat fiscal. C´est toujours elle qui va émettre le certificat fiscal.
