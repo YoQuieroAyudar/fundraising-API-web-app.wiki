@@ -3,7 +3,7 @@ Haga clic en este enlace para acceder a la aplicación web de recaudación de do
 [web.microhuchasolidaria.org](http://web.microhuchasolidaria.org/) o su versión para móvil [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=es). Son muy similares.
 
 ## La asociación
-La actividad principal de la asociación española sin ánimo de lucro [Micro Hucha Solidaria](https://microhuchasolidaria.org/es/contacto/) registrada bajo el numero 610557es de poner a disposición de las asociaciones y fundaciones sin ánimo de lucro españolas una ayuda GRATUITA en forma de personas y medios tecnológicos para la captación de donativos #fundraising
+La actividad principal de la asociación española sin ánimo de lucro [Micro Hucha Solidaria](https://microhuchasolidaria.org/es/contacto/) registrada bajo el numero 610557 es de poner a disposición de las asociaciones y fundaciones sin ánimo de lucro españolas una ayuda GRATUITA en forma de personas y medios tecnológicos para la captación de donativos #fundraising
 
 ## Dar de forma segura
 Todos nuestros pagos son gestionados y asegurados por la empresa Mangopay. 59 boulevard Royal L-2449 Luxembourg. Mangopay es una entidad de dinero electrónico aprobada por el regulador del sector financiero (CSSF). Podemos activar el modo 3-D con el envío de un mensaje de texto, protocolo desarrollado por Visa y MasterCard con el fin de limitar los riesgos de fraude en Internet para ciertos pagos.
