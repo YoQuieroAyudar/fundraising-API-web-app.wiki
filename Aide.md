@@ -29,20 +29,7 @@ Après avoir créé et validé votre compte, choisissez un pays francophone, rec
 En France, comme résident fiscal français, votre don à une association ou une fondation bénéficiaire peut faire l’objet d’une réduction d’impôt allant de 66 à 75 % du montant de votre don. Avec l´application pour mobile, vous pouvez demandez à l´organisme solidaire auquel vous avez fais un don votre certificat fiscal.
 
 ## Ajouter l´application web de collecte de dons pour des organismes à but non lucratif à votre site web en quelques secondes !
-Nous sommes en train de réaliser une application web qui permet de réaliser des dons aux organismes de bienfaisance. Vous aussi, vous pouvez insérer cette application sur votre page web et collaborer à la collecte de dons ensemble.
-
-
-- Choisissez où vous voulez faire un don: France, Belgique, Suisse, Maroc, Tunisie...  Plus de pays arrivent.
-- Disponible en anglais, français, espagnol et arabe. Aidez-nous à traduire dans plus de langues.
-- Donnez de 2 jusqu'à 10 euros autant de fois que vous le souhaitez à plus de 200 organismes de bienfaisance du monde ! 
-- Inscrivez-vous pour créer votre compte et confirmez avec votre email.
-- Connectez-vous avec votre email et mot de passe.
-- Découvrez les organismes de bienfaisance, leur mission, le total des dons qu´ils ont reçus et leur compte twitter. 
-- Créditez votre portefeuille virtuel (e-Wallet) avec votre carte de crédit (Les commissions de carte de crédit s´appliquent). Votre portefeuille virtuel vous permet de transférer en toute sécurité de l'argent.
-- Choisissez un organisme de bienfaisance et faites un don avec votre portefeuille virtuel. Service sécurisé et sans commission.
-- Collaborez! Ce widget est en Open source sur Github.
-- Collaborez! Aidez-nous à traduire ce widget.
-- Vidéo d´introduction et/ou sponsors sur la page de login.
+Nous avons réalisé une application web (web app) qui permet de réaliser des dons aux organismes de bienfaisance. Vous aussi, vous pouvez insérer cette application sur votre page web ou votre blog et collaborer à la collecte de dons ensemble.
 
 ![](https://microhuchasolidaria.org/wp-content/uploads/2017/04/fundraising-widget-1-1.png)
 
