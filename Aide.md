@@ -20,10 +20,13 @@ Vous pouvez créer un compte  comme utilisateur pour faire un don à un organism
 
 ## Créer un compte comme établissement 
 Vous pouvez créer un compte  comme établissement solidaire pour aider notre association. L´application va vous demander de confirmer l´adresse de votre établissement pour pouvoir la positionner sur une carte puis vous vous devrez valider votre compte par email.
-Un établissement solidaire aide notre association et paye un abonnement  mensuel de 10 euros + frais de gestion de carte bancaire + TVA et est présent dans la carte des établissements solidaires visible par tous les utlisateurs. Vous pouvez payer un abonnement de 1, 3 ou 6 mois et Vous recevrez une facture par email.
+Un établissement solidaire aide notre association et paye un abonnement  mensuel de 10 euros + frais de gestion de carte bancaire + TVA et est présent dans la carte des établissements solidaires visible par tous les utlisateurs. Vous pouvez payer un abonnement de 1, 3 ou 6 mois et vous recevrez une facture par email.
 
 ## Faites un don à un organisme solidaire
 Après avoir créé et validé votre compte, choisissez un pays francophone, rechargez votre compte solidaire avec votre carte de crédit puis faites un don de 2 à 10 euros. Vous pouvez donner plusieurs fois.
+
+## Demandez votre certificat fiscal
+En France, comme résident fiscal français, votre don à une association ou une fondation bénéficiaire peut faire l’objet d’une réduction d’impôt allant de 66 à 75 % du montant de votre don. Avec l´application pour mobile, vous pouvez demandez à l´organisme solidaire auquel vous avez fais un don votre certificat fiscal.
 
 ## Ajouter l´application web de collecte de dons pour des organismes à but non lucratif à votre site web en quelques secondes !
 Nous sommes en train de réaliser une application web qui permet de réaliser des dons aux organismes de bienfaisance. Vous aussi, vous pouvez insérer cette application sur votre page web et collaborer à la collecte de dons ensemble.
