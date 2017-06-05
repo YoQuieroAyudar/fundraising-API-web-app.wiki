@@ -5,6 +5,13 @@ Cliquez sur ce lien pour visionner la démo de l´application web de collecte de
 ## Notre association
 Nous sommes l´association française numéro sans but lucratif [Je Vais Aider](https://jevaisaider.org/fr/contact/) inscrite sous le numéro W922010775 
 
+## Créer un compte
+Vous pouvez créer un compte  comme utilisateur pour faire un don à un organisme solidaire ou comme établissement solidaire pour aider notre association. Dans les deux cas, vous devrez valider votre compte par email. 
+
+## Créer un compte comme établissement 
+Vous pouvez créer un compte  comme établissement solidaire pour aider notre association puis le valider par email.
+Un établissement solidaire aide notre association et paye un abonnement  mensuel de 10 euros et est présent dans une carte des établissements solidaires.
+
 ## Faites un don à un organisme solidaire
 - Choisissez un pays francophone, rechargez votre compte solidaire avec votre carte de crédit puis faites un don de 2 à 10 euros. Vous pouvez donner plusieurs fois.
 
