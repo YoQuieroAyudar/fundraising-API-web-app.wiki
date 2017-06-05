@@ -28,7 +28,7 @@ Après avoir créé et validé votre compte, choisissez un pays francophone, rec
 
 ## Donnez en toute sécurité
 Tous nos paiements sont gérés et sécurisés par la société Mangopay. 59 boulevard Royal L-2449 Luxembourg.
-Mangopay est une société de monnaie électronique approuvée par l'organisme de réglementation du secteur financier(CSSF).
+Mangopay est une société de monnaie électronique approuvée par l'organisme de réglementation du secteur financier(CSSF) depuis 2012.
 Nous pouvons activer le mode 3-D Secure  avec l´envoi d´un SMS. Protocole développé par Visa et MasterCard limitant les risques de fraude sur Internet pour certains paiements.
 
 ## Demandez votre certificat fiscal
