@@ -1,3 +1,6 @@
+## About us
+We are the French non-profit charity registration number W922010775  [Je Vais Aider](https://jevaisaider.org/fr/contact/)
+
 # Fundraising API web app #
 Work in progress: vueJS web app that works with # fundraising API.
 This web-app is designed to a compact web-component, to be easily integrated/personalized in a third-party website.
@@ -6,8 +9,7 @@ This web-app is designed to a compact web-component, to be easily integrated/per
 Click on this link for fundraising web-app for non-profit organizations
 [web.iwanttohelp.org.uk](http://web.iwanttohelp.org.uk) or get the mobile [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=en) app. Both are very similar.
 
-## About us
-We are the French non-profit charity registration number W922010775  [Je Vais Aider](https://jevaisaider.org/fr/contact/)
+
 
 ## Donate ##
 - Select Spain, credit your account with your credit card and donate to spain non-profit organizations.
