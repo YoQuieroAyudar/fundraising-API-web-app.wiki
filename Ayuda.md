@@ -1,13 +1,13 @@
-## Demostración
-Haga clic en este enlace para acceder a la aplicación web de recaudación de donativos para organizaciones sin ánimo de lucro
-[web.microhuchasolidaria.org](http://web.microhuchasolidaria.org/) o su versión para móvil [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=es). En breve, las aplicaciones serán iguales: un usuario se podrá dar de alta en la web, poner saldo en su cuenta solidaria en la app, y ver sus donativos en la web.
-
 ## La asociación
 La actividad principal de la asociación española sin ánimo de lucro [Micro Hucha Solidaria](https://microhuchasolidaria.org/es/contacto/) registrada bajo el numero 610557 es de poner a disposición de las asociaciones y fundaciones sin ánimo de lucro españolas una ayuda GRATUITA en forma de personas y medios tecnológicos para la captación de donativos #fundraising
 
 - En twitter, somos [@YQuieroAyudar](https://twitter.com/YQuieroAyudar?lang=es)
 - En Facebook, somos [YQuieroAyudar](https://www.facebook.com/YQuieroAyudar/)
 - En Internet, somos [Asociación Micro Hucha Solidaria](https://microhuchasolidaria.org/es/api/)
+
+## Demostración
+Haga clic en este enlace para acceder a la aplicación web de recaudación de donativos para organizaciones sin ánimo de lucro
+[web.microhuchasolidaria.org](http://web.microhuchasolidaria.org/) o su versión para móvil [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=es). En breve, las aplicaciones serán iguales: un usuario se podrá dar de alta en la web, poner saldo en su cuenta solidaria en la app, y ver sus donativos en la web.
 
 ## Darse de alta como usuario
 [Haga clic aquí](https://yoquieroayudar.github.io/?user-signup=true&lang=es#/) para dar de alta una cuenta de usuario y confirme su cuenta en su correo electrónico. Podrá donar a una organización solidaria de su elección.
