@@ -1,5 +1,5 @@
 ## Notre association
-Nous sommes l´association française numéro sans but lucratif [Je Vais Aider](https://jevaisaider.org/fr/contact/) inscrite sous le numéro W922010775. 
+Nous sommes l´association française sans but lucratif [Je Vais Aider](https://jevaisaider.org/fr/contact/) inscrite sous le numéro W922010775. 
 
 ## Déclaration à la préfecture des Hauts-de-Seine.
 ASSOCIATION JE VAIS AIDER (JEVAISAIDER).
