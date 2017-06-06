@@ -7,6 +7,7 @@ La actividad principal de la asociación española sin ánimo de lucro [Micro Hu
 
 - En twitter, somos [@YQuieroAyudar](https://twitter.com/YQuieroAyudar?lang=es)
 - En Facebook, somos [YQuieroAyudar](https://www.facebook.com/YQuieroAyudar/)
+- En Internet, somos [Asociación Micro Hucha Solidaria](https://microhuchasolidaria.org/es/api/)
 
 ## Darse de alta como usuario
 [Haga clic aquí](https://yoquieroayudar.github.io/?user-signup=true&lang=es#/) para dar de alta una cuenta de usuario y confirme su cuenta en su correo electrónico. Podrá donar a una organización solidaria de su elección.
