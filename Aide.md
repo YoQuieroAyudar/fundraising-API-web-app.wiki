@@ -18,10 +18,6 @@ connexes ou complémentaires ou susceptibles d'en favoriser la réalisation ou l
 Date de la déclaration : 29 novembre 2016.
 [Lien vers le journal officiel](http://www.journal-officiel.gouv.fr/publications/assoc/pdf/2016/0051/JOAFE_PDF_Unitaire_20160051_01800.pdf)
 
-## Démo
-Cliquez sur ce lien pour visionner la démo de l´application web de collecte de dons pour des organismes à but non lucratif
-[web.jevaisaider.org](http://web.jevaisaider.org/) ou la version pour mobile [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr). Elles sont très similaires.
-
 ## Créer un compte
 [Cliquez ici](https://yoquieroayudar.github.io/?user-signup=true&lang=fr#/) pour créer un compte  comme utilisateur et validez votre compte dans votre email. Vous pourrez faire un don à un organisme solidaire de votre choix. 
 
