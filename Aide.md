@@ -39,14 +39,14 @@ L´application web [web.jevaisaider.org](http://web.jevaisaider.org/) permet de 
 ![](https://microhuchasolidaria.org/wp-content/uploads/2017/04/fundraising-widget-1-1.png)
 
 ## Pour insérer notre application web
-Copiez l'extrait de codes suivant et collez-le en HTML dans votre page Web. Votre contribution aidera beaucoup les organismes de bienfaisance avec lesquels nous collaborons.
+Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou blog. Votre contribution aidera beaucoup les organismes de bienfaisance avec lesquels nous collaborons.
 ```
 <!-- Method générale-->
 <iframe style="min-height:505px" src="https://yoquieroayudar.github.io?lang=fr"></iframe>
 ```
 ```
-<!-- Méthode inscription-->
-<iframe style="min-height:505px" src="https://yoquieroayudar.github.io/?user-signup=true&lang=fr#/"></iframe>
+<!-- Méthode inscription utilisateur-->
+<iframe style="min-height:505px" src="https://yoquieroayudar.github.io/?user-signup=true&lang=fr"></iframe>
 ```
 
 ## Pour les organismes de bienfaisance
