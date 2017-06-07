@@ -5,6 +5,8 @@ La actividad principal de la asociación española sin ánimo de lucro Micro Huc
 - En Facebook, somos [YQuieroAyudar](https://www.facebook.com/YQuieroAyudar/)
 - En Internet, somos [Asociación Micro Hucha Solidaria](https://microhuchasolidaria.org/es/api/)
 
+![Logo asociación Micro Hucha Solidaria](https://microhuchasolidaria.org/wp-content/uploads/2017/05/Logo-YoQuieroAyudar-XL.png)
+
 ## Demostración
 Haga clic en este enlace para acceder a la aplicación web de recaudación de donativos para organizaciones sin ánimo de lucro
 [web.microhuchasolidaria.org](http://web.microhuchasolidaria.org/) o su versión para móvil [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=es). En breve, las aplicaciones serán iguales: un usuario se podrá dar de alta en la web, poner saldo en su cuenta solidaria en la app, y ver sus donativos en la web.
