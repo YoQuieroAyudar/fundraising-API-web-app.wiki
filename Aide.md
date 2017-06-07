@@ -19,7 +19,7 @@ Date de la déclaration : 29 novembre 2016.
 [Lien vers le journal officiel](http://www.journal-officiel.gouv.fr/publications/assoc/pdf/2016/0051/JOAFE_PDF_Unitaire_20160051_01800.pdf)
 
 ## Créer un compte
-[Cliquez ici](https://yoquieroayudar.github.io/?user-signup=true&lang=fr#/) pour créer un compte  comme utilisateur et validez votre compte dans votre email. Vous pourrez faire un don à un organisme solidaire de votre choix. 
+[Cliquez ici](https://yoquieroayudar.github.io/?user-signup=true&lang=fr#/) pour créer un compte  comme utilisateur et validez votre compte dans votre email. Vous pourrez faire un micro-don de 2 jusqu´à 10 euros à un organisme solidaire de votre choix autant de fois que vous le désirez.
 
 ## Créer un compte comme établissement 
 [Cliquez ici](https://yoquieroayudar.github.io/?pos-signup=true&lang=fr#/) pour créer un compte  comme établissement solidaire pour aider notre association. L´application va vous demander de confirmer l´adresse de votre établissement pour pouvoir la positionner sur une carte puis vous devrez valider votre compte par email.
