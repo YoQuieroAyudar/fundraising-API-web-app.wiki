@@ -1,0 +1,1 @@
+![Poster Association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2016/11/Poster-JeVaisAider-1-724x1024.png)
