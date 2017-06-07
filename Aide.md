@@ -7,6 +7,8 @@ Nous sommes l´association française sans but lucratif Je Vais Aider  collecte 
 
 Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider pour [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr) et le [web.jevaisaider.org](http://web.jevaisaider.org/)
 
+![Logo association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/03/Logo-JeVaisAider-XL.png)
+
 ## Déclaration à la préfecture des Hauts-de-Seine.
 ASSOCIATION JE VAIS AIDER (JEVAISAIDER).
 Objet : contribuer à la collecte de micro-dons pour d'autres associations sans but lucratif et fondations, en
