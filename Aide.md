@@ -41,7 +41,7 @@ L´application web [web.jevaisaider.org](http://web.jevaisaider.org/) permet de 
 ## Pour insérer notre application web
 Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou blog. Votre contribution aidera beaucoup les organismes de bienfaisance avec lesquels nous collaborons.
 ```
-<!-- Method générale-->
+<!-- Méthode générale-->
 <iframe style="min-height:505px" src="https://yoquieroayudar.github.io?lang=fr"></iframe>
 ```
 ```
