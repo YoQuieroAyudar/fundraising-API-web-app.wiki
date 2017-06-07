@@ -14,6 +14,7 @@ favorisant le concours actif des personnes qui vont réaliser les micro-dons au 
 informatique (les ressources annuelles sont liées aux cotisations des membres actifs et aux prestations
 pour des établissements et sociétés liées aux besoins de l'objet principal) , et tous objets similaires,
 connexes ou complémentaires ou susceptibles d'en favoriser la réalisation ou le développement. 
+
 Date de la déclaration : 29 novembre 2016.
 [Lien vers le journal officiel](http://www.journal-officiel.gouv.fr/publications/assoc/pdf/2016/0051/JOAFE_PDF_Unitaire_20160051_01800.pdf)
 
