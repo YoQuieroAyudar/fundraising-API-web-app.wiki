@@ -34,7 +34,7 @@ Nous pouvons activer le mode 3-D Secure  avec l´envoi d´un SMS. Protocole dév
 En France, comme résident fiscal français, votre don à une association ou une fondation bénéficiaire peut faire l’objet d’une réduction d’impôt allant de 66 à 75 % du montant de votre don. Avec l´application pour mobile, vous pouvez demandez à l´organisme solidaire auquel vous avez fais un don votre certificat fiscal. C´est toujours elle qui va émettre le certificat fiscal.
 
 ## Ajouter l´application web de collecte de dons pour des organismes à but non lucratif à votre site web en quelques secondes !
-L´application web [web.jevaisaider.org](http://web.jevaisaider.org/) permet de réaliser des dons aux organismes de bienfaisance. Vous aussi, vous pouvez insérer cette application sur votre page web ou votre blog et collaborer à la collecte de dons ensemble.
+L´application web [web.jevaisaider.org](http://web.jevaisaider.org/) permet de réaliser des dons aux organismes de bienfaisance. Vous aussi, vous pouvez insérer cette application sur votre page web ou votre blog et collaborer ensemble à la collecte de dons.
 
 ![](https://microhuchasolidaria.org/wp-content/uploads/2017/04/fundraising-widget-1-1.png)
 
