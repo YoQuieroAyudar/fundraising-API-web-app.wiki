@@ -1,5 +1,5 @@
 ## Notre association
-Nous sommes l´association française sans but lucratif Je Vais Aider  collecte de micro-dons pour d'autres associations sans but lucratif et fondations inscrite sous le numéro W922010775. 
+Nous sommes l´association française sans but lucratif Je Vais Aider  collecte de micro-dons sans comissions pour d'autres associations sans but lucratif et fondations inscrite sous le numéro W922010775. 
 
 - Sur twitter, nous sommes [@JeVaisAider](https://twitter.com/JeVaisAider?lang=fr)
 - Sur Facebook, nous sommes [JeVaisAider](https://www.facebook.com/JeVaisAider/)
