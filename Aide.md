@@ -30,7 +30,7 @@ Un établissement solidaire aide notre association et paye un abonnement  mensue
 ## 5. Donnez en toute sécurité
 Tous nos paiements sont gérés et sécurisés par la société Mangopay. 59 boulevard Royal L-2449 Luxembourg.
 Mangopay est une société de monnaie électronique approuvée par l'organisme de réglementation du secteur financier(CSSF) depuis 2012.
-Nous pouvons activer le mode 3-D Secure  avec l´envoi d´un SMS. Protocole développé par Visa et MasterCard limitant les risques de fraude sur Internet pour certains paiements.
+Nous pouvons activer le mode 3D secure  avec l´envoi d´un SMS. Protocole développé par Visa et MasterCard limitant les risques de fraude sur Internet pour certains paiements.
 
 ## 6. Demandez votre certificat fiscal
 En France, comme résident fiscal français, votre don à une association ou une fondation bénéficiaire peut faire l’objet d’une réduction d’impôt allant de 66 à 75 % du montant de votre don. Avec l´application pour mobile, vous pouvez demandez à l´organisme solidaire auquel vous avez fais un don votre certificat fiscal. C´est toujours elle qui va émettre le certificat fiscal.
