@@ -61,6 +61,39 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou bl
 > Arabe: organismes@jevaisaider.org - (+34) 602 35 56 42.
 > Français/Anglais: info@jevaisaider.org -  (+33) 07 68 01 72 38.
 
+## Bulletin d’adhésion pour les organismes d’intérêt général
+
+A renvoyer par courrier et par mail avec un relevé d´identité bancaire.
+
+Association  Je Vais Aider
+Enregistrée sous le numéro W922010775
+35, rue Pierre Brossolette.
+92300 Levallois -Perret – France
+info@jevaisaider.org
+Tél. :  +33 1 84 19 17 87
+
+Le……,  à …………
+
+Monsieur le Président,
+
+Je soussignée Mr/Mme ………………. demeurant à……………….,  avec numéro de carte d´identité ………………….  déclare souhaiter recevoir les micro-dons des donateurs de  l´application JeVaisAider de l’association Je Vais Aider.
+
+Que l´organisme que je représente, …………………….. peut recevoir des dons au titre d´organisme d’intérêt général ou reconnu d’utilité publique et émettre un reçu fiscal au donateur si il/elle en fait la demande.
+
+- Que le numéro IBAN du compte bancaire de notre organisme pour recevoir les dons (International Bank Account Number (IBAN) ) est: ………………………………………
+- Que le code BIC du compte bancaire de notre organisme est (Bank Identifier Code) est: ………………………………………
+- Que le compte email pour être informé des dons et des demandes de reçus fiscaux est : …………………………………..
+
+À ce titre, je prends connaissance qu´un exemplaire des statuts de l´association Je Vais Aider et des conditions générales d´utilisation sont en ligne sur le site web :
+https://jevaisaider.org/fr/conditions-generales-dutilisation-du-site/ https://jevaisaider.org/fr/status/
+
+Mon organisme est exonéré de cotisation pour recevoir des micro-dons et les reçoit dans leur intégralité.
+
+Dans l’attente, je vous prie de recevoir, Monsieur le Président, l’expression de ma considération distinguée.
+
+ 
+Signature
+
 ## Collaborez
 https://github.com/YoQuieroAyudar/fundraising-API-web-app
 
