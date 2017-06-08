@@ -66,9 +66,9 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou bl
 A renvoyer par courrier et par mail avec un relevé d´identité bancaire.
 
 Association  Je Vais Aider
-Enregistrée sous le numéro W922010775
 35, rue Pierre Brossolette.
 92300 Levallois -Perret – France
+
 info@jevaisaider.org
 Tél. :  +33 1 84 19 17 87
 
