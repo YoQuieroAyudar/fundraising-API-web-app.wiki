@@ -7,11 +7,6 @@ Nous sommes l´**association française Je Vais Aider**, sans but lucratif, insc
 
 [Cliquez pour voir une démo ](https://drive.google.com/file/d/0BzLh5zOTzknaSU05dmljYmgtNWc/view)
 
-<video width="99%" height="540" autoplay loop muted markdown="0">
-        <source src="https://drive.google.com/file/d/0BzLh5zOTzknaSU05dmljYmgtNWc/view" type="video/mp4" markdown="0" >
-        <source src="https://drive.google.com/file/d/0BzLh5zOTzknaSU05dmljYmgtNWc/view" type="video/webm" markdown="0">
-    </video>
-
 Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider pour [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr) et le [web.jevaisaider.org](http://web.jevaisaider.org/)
 
 ![Logo association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/03/Logo-JeVaisAider-XL.png)
