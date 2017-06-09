@@ -1,5 +1,5 @@
 ## 1. Notre association
-Nous sommes l´association française sans but lucratif Je Vais Aider  inscrite sous le numéro W922010775 qui collecte des micro-dons sans comission pour d'autres associations et fondations sans but lucratif. Nous voulons avec l´aide de nos partenaires editoriaux (Voir rubrique [Partenariat éditorial](#7-partenariat--editorial)) créer un grand élan de solidarité grâce aux micro-dons pour l´ensemble des associations et fondations à but non lucratif que nous fédérons.
+Nous sommes l´association française Je Vais Aider, sans but lucratif inscrite sous le numéro W922010775 qui collecte des micro-dons sans comission pour d'autres associations et fondations sans but lucratif. Nous voulons avec l´aide de nos partenaires editoriaux (Voir rubrique [Partenariat éditorial](#7-partenariat--editorial)) créer un grand élan de solidarité grâce aux micro-dons pour l´ensemble des associations et fondations à but non lucratif que nous fédérons.
 
 - Sur twitter, nous sommes [@JeVaisAider](https://twitter.com/JeVaisAider?lang=fr)
 - Sur Facebook, nous sommes [JeVaisAider](https://www.facebook.com/JeVaisAider/)
