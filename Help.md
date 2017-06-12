@@ -1,5 +1,6 @@
 ## 1. About us
-![I Want To Help](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-Iwanttohelp-XL.png)
+
+[![I Want To Help](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-Iwanttohelp-XL.png)](http://web.iwanttohelp.org.uk)
 
 We are the French non-profit charity registration number W922010775  [Je Vais Aider](https://jevaisaider.org/fr/contact/)
 
