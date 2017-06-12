@@ -1,6 +1,7 @@
 ## 1. La asociación
 
-![Logo asociación Micro Hucha Solidaria](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-YoQuieroAyudar-XL.png)
+
+[![Logo asociación Micro Hucha Solidaria](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-YoQuieroAyudar-XL.png)](http://web.microhuchasolidaria.org)
 
 La actividad principal de la asociación española sin ánimo de lucro Micro Hucha Solidaria registrada bajo el numero 610557 es de poner a disposición de las asociaciones y fundaciones sin ánimo de lucro españolas una ayuda GRATUITA en forma de personas y medios tecnológicos para la captación de donativos #fundraising
 
