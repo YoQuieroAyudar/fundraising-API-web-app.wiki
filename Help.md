@@ -1,8 +1,7 @@
 ## 1. About us
-We are the French non-profit charity registration number W922010775  [Je Vais Aider](https://jevaisaider.org/fr/contact/)
-
 ![I Want To Help](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-Iwanttohelp-XL.png)
 
+We are the French non-profit charity registration number W922010775  [Je Vais Aider](https://jevaisaider.org/fr/contact/)
 
 ## 2. Déclaration à la préfecture des Hauts-de-Seine.
 ASSOCIATION JE VAIS AIDER (JEVAISAIDER).
