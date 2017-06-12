@@ -1,4 +1,7 @@
 ## 1. Notre association
+
+![Logo Association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-JeVaisAider-XL.png)
+
 Nous sommes l´**association française Je Vais Aider**, sans but lucratif, inscrite sous le numéro W922010775 qui collecte des micro-dons sans comission pour d'autres associations et fondations sans but lucratif. Nous voulons avec l´aide de nos partenaires editoriaux (Voir rubrique [Partenariat éditorial](#7-partenariat--editorial)) créer un grand élan de solidarité grâce aux micro-dons pour l´ensemble des associations et fondations à but non lucratif que nous fédérons.
 
 - Sur twitter, nous sommes [@JeVaisAider](https://twitter.com/JeVaisAider?lang=fr)
@@ -9,7 +12,6 @@ Nous sommes l´**association française Je Vais Aider**, sans but lucratif, insc
 
 Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider pour [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr) et le [web.jevaisaider.org](http://web.jevaisaider.org/)
 
-![Logo association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/03/Logo-JeVaisAider-XL.png)
 - Site Internet [Association Je Vais Aider ](https://jevaisaider.org/fr/api-2/)
 
 ## 2. Déclaration à la préfecture des Hauts-de-Seine.
