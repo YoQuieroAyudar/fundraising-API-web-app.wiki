@@ -3,7 +3,7 @@ Nous sommes l´**association française Je Vais Aider**, sans but lucratif, insc
 
 - Sur twitter, nous sommes [@JeVaisAider](https://twitter.com/JeVaisAider?lang=fr)
 - Sur Facebook, nous sommes [JeVaisAider](https://www.facebook.com/JeVaisAider/)
-- Sur Internet,  [Application de don ](http://web.jevaisaider.org)
+- Sur Internet,  [Application de don (webapp) ](http://web.jevaisaider.org)
 - Sur Internet, nous sommes [Association Je Vais Aider ](https://jevaisaider.org/fr/api-2/)
 
 [Cliquez pour voir une démo ](https://drive.google.com/file/d/0BzLh5zOTzknaSU05dmljYmgtNWc/view)
