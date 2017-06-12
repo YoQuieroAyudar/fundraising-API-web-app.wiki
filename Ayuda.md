@@ -1,4 +1,4 @@
-## La asociación
+## 1. La asociación
 La actividad principal de la asociación española sin ánimo de lucro Micro Hucha Solidaria registrada bajo el numero 610557 es de poner a disposición de las asociaciones y fundaciones sin ánimo de lucro españolas una ayuda GRATUITA en forma de personas y medios tecnológicos para la captación de donativos #fundraising
 
 - En twitter, somos [@YQuieroAyudar](https://twitter.com/YQuieroAyudar?lang=es)
