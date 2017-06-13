@@ -12,6 +12,7 @@ La actividad principal de la asociación española sin ánimo de lucro Micro Huc
 
 - En twitter, somos [@YQuieroAyudar](https://twitter.com/YQuieroAyudar?lang=es)
 - En Facebook, somos [YQuieroAyudar](https://www.facebook.com/YQuieroAyudar/)
+- En LinkedIn, somos la [Asociación Micro Hucha Solidaria](https://www.linkedin.com/groups/8527508)
 
 ## Demostración
 Haga clic en este enlace para acceder a la aplicación web de recaudación de donativos para organizaciones sin ánimo de lucro
