@@ -71,7 +71,7 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou bl
 > Français/Anglais: info@jevaisaider.org -  (+33) 07 68 01 72 38.
 
 ## 10. Devise des dons
-Nous effectuons toujours le paiement des dons en euros et sans aucune commission. Seul les frais de virement bancaire et de change à l'international seront déduits des dons. En Europe, Espace unique de paiement en euros appelé zone SEPA, il n´y a pas de frais de virement bancaire.
+Nous effectuons toujours le paiement des dons en euros et sans aucune commission. Seul les frais de virement bancaire et de change à l'international seront déduits des dons. En Europe, espace unique de paiement en euros appelé zone SEPA, il n´y a pas de frais de virement bancaire.
 
 ## 11. Bulletin d’adhésion pour les organismes d’intérêt général
 
