@@ -17,6 +17,7 @@ Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider p
 
 - Sur twitter, nous sommes [@JeVaisAider](https://twitter.com/JeVaisAider?lang=fr)
 - Sur Facebook, nous sommes [JeVaisAider](https://www.facebook.com/JeVaisAider/)
+- Sur LinkedIn, nous sommes [https://www.linkedin.com/groups/8527508](Association Je Vais Aider)
 
 ## 3. Déclaration à la préfecture des Hauts-de-Seine.
 ASSOCIATION JE VAIS AIDER (JEVAISAIDER).
