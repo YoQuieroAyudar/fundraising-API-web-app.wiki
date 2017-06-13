@@ -18,6 +18,7 @@ Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider p
 
 ## 3. Bénévoles
 Vous aussi, vous pouvez nous aider comme bénévole. Contactez-nous !  _**WhatsApp: (+34) 644 610 680**_
+
 Comme bénévole, vous pouvez contacter les associations proches de chez-vous, les établissements solidaires, nous aider à mieux communiquer...
 
 ## 4. Déclaration à la préfecture des Hauts-de-Seine.
