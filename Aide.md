@@ -17,9 +17,10 @@ Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider p
 - Site Internet [Association Je Vais Aider ](https://jevaisaider.org/fr/api-2/)
 
 ## 3. Bénévoles
-Vous aussi, vous pouvez nous aider comme bénévole. Contactez-nous !  _**WhatsApp: (+34) 644 610 680**_
+Vous aussi, vous pouvez nous aider comme bénévole. Contactez-nous !  
+_**WhatsApp: (+34) 644 610 680**_
 
-Comme bénévole, vous pouvez contacter les associations, fondations et organismes solidaires proches de chez-vous, les établissements solidaires, vous pouvez nous aider à diffuser notre logo et poster,  vous pouvez parler de nous dans des réunions, des congrés, vous pouvez nous aider à mieux communiquer...
+Comme bénévole, vous pouvez partager cette page qui vous informe sur l´activité de l´association, vous pouvez vous inscrire comme utilisateur (donateur) et former d´autres personnes à le faire, vous pouvez contacter les associations, fondations et organismes solidaires proches de chez-vous, les établissements solidaires, vous pouvez nous aider à diffuser notre logo et poster,  vous pouvez parler de nous dans des réunions, des congrés, vous pouvez nous aider à mieux communiquer...
 
 ## 4. Déclaration à la préfecture des Hauts-de-Seine.
 ASSOCIATION JE VAIS AIDER (JEVAISAIDER).
