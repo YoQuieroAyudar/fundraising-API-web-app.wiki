@@ -9,13 +9,12 @@ Nous sommes l´**association française Je Vais Aider**, sans but lucratif, insc
 
 Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider pour [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr) et le [web.jevaisaider.org](http://web.jevaisaider.org/)
 
-- Site Internet [Association Je Vais Aider ](https://jevaisaider.org/fr/api-2/)
-
-## 2. Sur les réseaux sociaux
+## 2. Sur les réseaux sociaux et le web
 
 - Sur twitter, nous sommes [@JeVaisAider](https://twitter.com/JeVaisAider?lang=fr)
 - Sur Facebook, nous sommes [JeVaisAider](https://www.facebook.com/JeVaisAider/)
 - Sur LinkedIn, nous sommes [Association Je Vais Aider](https://www.linkedin.com/groups/8527508)
+- Site Internet [Association Je Vais Aider ](https://jevaisaider.org/fr/api-2/)
 
 ## 3. Déclaration à la préfecture des Hauts-de-Seine.
 ASSOCIATION JE VAIS AIDER (JEVAISAIDER).
