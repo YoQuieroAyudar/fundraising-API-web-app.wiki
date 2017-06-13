@@ -5,9 +5,13 @@ _**¡Haga clic en el logo para acceder a la aplicación web de donativos!**_
 
 La actividad principal de la asociación española sin ánimo de lucro Micro Hucha Solidaria registrada bajo el numero 610557 es de poner a disposición de las asociaciones y fundaciones sin ánimo de lucro españolas una ayuda GRATUITA en forma de personas y medios tecnológicos para la captación de donativos #fundraising
 
+
+- En Internet, somos [Asociación Micro Hucha Solidaria](https://microhuchasolidaria.org/es/api/)
+
+## 2. Redes sociales
+
 - En twitter, somos [@YQuieroAyudar](https://twitter.com/YQuieroAyudar?lang=es)
 - En Facebook, somos [YQuieroAyudar](https://www.facebook.com/YQuieroAyudar/)
-- En Internet, somos [Asociación Micro Hucha Solidaria](https://microhuchasolidaria.org/es/api/)
 
 ## Demostración
 Haga clic en este enlace para acceder a la aplicación web de recaudación de donativos para organizaciones sin ánimo de lucro
