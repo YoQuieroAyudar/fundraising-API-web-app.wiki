@@ -69,7 +69,10 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou bl
 > Arabe: organismes@jevaisaider.org - (+34) 602 35 56 42.
 > Français/Anglais: info@jevaisaider.org -  (+33) 07 68 01 72 38.
 
-## 10. Bulletin d’adhésion pour les organismes d’intérêt général
+## 10. Devise de dons
+Nous effectuons toujours le paiement de dons en euros et sans aucune comission.
+
+## 11. Bulletin d’adhésion pour les organismes d’intérêt général
 
 A renvoyer par courrier et par mail avec un relevé d´identité bancaire.
 
@@ -101,8 +104,11 @@ Dans l’attente, je vous prie de recevoir, Monsieur le Président, l’expressi
  
 Signature
 
-## 11. Collaborez
+## 12. Collaborez
 https://github.com/YoQuieroAyudar/fundraising-API-web-app
 
-## 12. Collaborez pour la traduction
+## 13. Collaborez pour la traduction
 https://github.com/YoQuieroAyudar/fundraising-API-web-app/tree/master/webapp/translations/locales
+
+## 14. Affiche de Je Vais Aider
+[https://jevaisaider.org/wp-content/uploads/2016/11/Poster-JeVaisAider-1-724x1024.png](Affiche Association Je Vais Aider)
