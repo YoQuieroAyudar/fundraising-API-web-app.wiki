@@ -28,9 +28,9 @@ Date de la déclaration : 29 novembre 2016.
 ## 3. Créer un compte
 [Cliquez ici](https://yoquieroayudar.github.io/?user-signup=true&lang=fr#/) pour créer un compte  comme utilisateur et validez votre compte dans votre email. Vous pourrez faire un micro-don de 2 jusqu´à 10 euros à un organisme solidaire de votre choix autant de fois que vous le désirez.
 
-## 4. Créer un compte comme établissement 
+## 4. Créer un compte comme établissement solidaire
 [Cliquez ici](https://yoquieroayudar.github.io/?pos-signup=true&lang=fr#/) pour créer un compte  comme établissement solidaire pour aider notre association. L´application va vous demander de confirmer l´adresse de votre établissement pour pouvoir la positionner sur une carte puis vous devrez valider votre compte par email.
-Un établissement solidaire aide notre association et paye un abonnement  mensuel de 10 euros + frais de gestion de carte bancaire + TVA et est présent dans la carte des établissements solidaires visible par tous les utlisateurs. Vous pouvez payer un abonnement de 1, 3 ou 6 mois et vous recevrez une facture par email.
+Un établissement solidaire aide notre association et paye un abonnement  mensuel de 10 euros + frais de gestion de carte bancaire + TVA et est présent dans la carte des établissements solidaires visible par tous les utilisateurs. Vous pouvez payer un abonnement de 1, 3 ou 6 mois et vous recevrez une facture par email.
 
 ## 5. Donnez en toute sécurité
 Tous nos paiements sont gérés et sécurisés par la société Mangopay. 59 boulevard Royal L-2449 Luxembourg.
