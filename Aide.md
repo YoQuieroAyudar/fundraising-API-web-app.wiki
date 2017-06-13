@@ -5,8 +5,6 @@ _**Cliquez sur notre logo pour accéder à l´application web de dons!**_
 
 Nous sommes l´**association française Je Vais Aider**, sans but lucratif, inscrite sous le numéro W922010775 qui collecte des micro-dons sans comission pour d'autres associations et fondations sans but lucratif. Nous voulons avec l´aide de nos partenaires editoriaux (Voir rubrique [Partenariat éditorial](#7-partenariat--editorial)) créer un grand élan de solidarité grâce aux micro-dons pour l´ensemble des associations et fondations à but non lucratif que nous fédérons.
 
-- Sur Internet,  [Application de don (Web App) ](http://web.jevaisaider.org)
-
 [Cliquez pour voir une démo ](https://drive.google.com/file/d/0BzLh5zOTzknaSU05dmljYmgtNWc/view)
 
 Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider pour [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr) et le [web.jevaisaider.org](http://web.jevaisaider.org/)
