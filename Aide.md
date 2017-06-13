@@ -43,8 +43,8 @@ En France, comme résident fiscal français, votre don à une association ou une
 ## 7. Partenariat  editorial
 L´application web [web.jevaisaider.org](http://web.jevaisaider.org/) permet de réaliser des dons aux organismes de bienfaisance. Vous aussi, vous pouvez insérer cette application sur votre page web ou votre blog et collaborer ensemble à la collecte de dons. Vous serez notre partenaire de solidarité!  En tant que partenaire editorial, vous pourrez utilisez notre logo et informer vos lecteur de l´avancé des dons pour nos associations partenaires.
 
+![Web App Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/04/web-app-fr.png)
 
-![](https://microhuchasolidaria.org/wp-content/uploads/2017/04/fundraising-widget-1-1.png)
 
 ## 8. Pour insérer notre application web
 Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou blog. Votre contribution aidera beaucoup les organismes de bienfaisance avec lesquels nous collaborons.
