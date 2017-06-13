@@ -70,7 +70,7 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou bl
 > Français/Anglais: info@jevaisaider.org -  (+33) 07 68 01 72 38.
 
 ## 10. Devise de dons
-Nous effectuons toujours le paiement de dons en euros et sans aucune commission. La banque de votre organisme d’intérêt général le passe dans la monnaie locale si elle est différente de l´euro avec ses frais de change.
+Nous effectuons toujours le paiement de dons en euros et sans aucune commission. Seul les frais de virement bancaire et de change à l'international seront déduits des dons.
 
 ## 11. Bulletin d’adhésion pour les organismes d’intérêt général
 
