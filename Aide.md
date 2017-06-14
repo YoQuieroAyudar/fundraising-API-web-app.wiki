@@ -1,3 +1,21 @@
+1. Notre association
+2. Sur twitter #JeVaisAider
+3. Sur les réseaux sociaux et le web
+4. Bénévoles
+5. Déclaration à la préfecture des Hauts-de-Seine
+6. Créer un compte comme utilisateur
+7. Créer un compte comme établissement solidaire
+8. Donnez en toute sécurité
+9. Demandez votre certificat fiscal
+10. Partenariat  éditorial
+11. Pour insérer notre application web Je Vais Aider
+12. Pour les organismes de bienfaisance
+13. Devise des dons
+14. Bulletin d’adhésion pour les organismes d’intérêt général
+15. Collaborez
+16. Collaborez pour la traduction
+17. Affiche de Je Vais Aider
+
 ## 1. Notre association
 
 _**Cliquez sur notre logo pour accéder à l´application web de dons!**_
@@ -25,7 +43,7 @@ Vous aussi, vous pouvez nous aider comme bénévole. Contactez-nous !
 
 Comme bénévole, vous pouvez partager cette page qui vous informe sur l´activité de l´association, vous pouvez recruter vos propres collaborateurs bénévoles, vous pouvez nous liker sur [Facebook](https://www.facebook.com/JeVaisAider/) ou [twitter](https://twitter.com/JeVaisAider?lang=fr), vous pouvez twitter avec #JeVaisAider, vous pouvez vous inscrire comme utilisateur (donateur) et former d´autres personnes à le faire, vous pouvez contacter les associations, fondations et organismes solidaires proches de chez-vous, les établissements solidaires, vous pouvez nous aider à diffuser notre logo et poster,  vous pouvez organiser un événement solidaire, vous pouvez parler de nous dans des réunions, des congrès, vous pouvez réaliser des reportages sur l´activité des associations que vous connaissez et que vous voulez faire connaître, vous pouvez nous aider à mieux communiquer...
 
-## 5. Déclaration à la préfecture des Hauts-de-Seine.
+## 5. Déclaration à la préfecture des Hauts-de-Seine
 ASSOCIATION JE VAIS AIDER (JEVAISAIDER).
 Objet : contribuer à la collecte de micro-dons pour d'autres associations sans but lucratif et fondations, en
 favorisant le concours actif des personnes qui vont réaliser les micro-dons au travers d'une application
