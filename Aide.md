@@ -1,4 +1,4 @@
-1.   [Notre association](/wiki/Aide#1-notre-association)
+1. [Notre association](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#1-notre-association)
 2. Sur twitter #JeVaisAider
 3. Sur les réseaux sociaux et le web
 4. Bénévoles
