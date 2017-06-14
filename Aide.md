@@ -10,18 +10,19 @@ Nous sommes l´**association française Je Vais Aider**, sans but lucratif, insc
 Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider pour [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr) et le [web.jevaisaider.org](http://web.jevaisaider.org/)
 
 ## 2. Sur twitter
-Nous sommes [#JeVaisAider](https://twitter.com/hashtag/JeVaisAider?src=hash&lang=fr)
+[![#JeVaisAider](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_jevaisaider.png)](https://twitter.com/hashtag/JeVaisAider?src=hash&lang=fr)
+
 
 ## 3. Sur les réseaux sociaux et le web
 
-- Sur twitter, nous sommes [@JeVaisAider](https://twitter.com/JeVaisAider?lang=fr)
-- Sur Facebook, nous sommes [JeVaisAider](https://www.facebook.com/JeVaisAider/)
-- Sur LinkedIn, nous sommes [Association Je Vais Aider](https://www.linkedin.com/groups/8527508)
+- [![Twitter](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_twitter.png)](https://twitter.com/JeVaisAider?lang=fr)
+- [![Facebook](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_facebook.png)](https://www.facebook.com/JeVaisAider/)
+- [![LinkedIn](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_linkedin.png)](https://www.linkedin.com/groups/8527508)
 - Site Internet [Association Je Vais Aider ](https://jevaisaider.org/fr/api-2/)
 
 ## 4. Bénévoles
 Vous aussi, vous pouvez nous aider comme bénévole. Contactez-nous !  
-_**WhatsApp: (+34) 644 610 680**_
+![WhatsApp](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_whatsapp.png) (+34) 644 610 680
 
 Comme bénévole, vous pouvez partager cette page qui vous informe sur l´activité de l´association, vous pouvez nous liker sur [Facebook](https://www.facebook.com/JeVaisAider/) ou [twitter](https://twitter.com/JeVaisAider?lang=fr), vous pouvez twitter avec #JeVaisAider, vous pouvez vous inscrire comme utilisateur (donateur) et former d´autres personnes à le faire, vous pouvez contacter les associations, fondations et organismes solidaires proches de chez-vous, les établissements solidaires, vous pouvez nous aider à diffuser notre logo et poster,  vous pouvez parler de nous dans des réunions, des congrés, vous pouvez réaliser des reportages sur ´activité des associations que vous connaissez et que vous voulez faire connaître, vous pouvez nous aider à mieux communiquer...
 
