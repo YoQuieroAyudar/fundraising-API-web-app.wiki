@@ -22,10 +22,6 @@ Como voluntario, usted puede compartir esta página que informa sobre la activid
 
 ![WhatsApp](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_whatsapp-1.png) (+34) 644 610 680
 
-## Demostración
-Haga clic en este enlace para acceder a la aplicación web de recaudación de donativos para organizaciones sin ánimo de lucro
-[web.microhuchasolidaria.org](http://web.microhuchasolidaria.org/) o su versión para móvil [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=es). En breve, las aplicaciones serán iguales: un usuario se podrá dar de alta en la web, poner saldo en su cuenta solidaria en la app, y ver sus donativos en la web.
-
 ## Darse de alta como usuario
 [Haga clic aquí](https://yoquieroayudar.github.io/?user-signup=true&lang=es#/) para dar de alta una cuenta de usuario y confirme su cuenta en su correo electrónico. Podrá donar a una organización solidaria de su elección.
 
