@@ -18,6 +18,8 @@ La actividad principal de la asociación española sin ánimo de lucro Micro Huc
 
 ## 4. Voluntarios
 ¿Quieres ayudarnos? Bienvenido, bienvenida. ¡Contacta con nosotros!  
+Como voluntario, usted puede compartir esta página que informa sobre la actividad de la asociación, puede darle a me gusta en Facebook o Twitter, puede twitear con #JeVaisAider, puede registrarse como usuario (donante) y entrenar a otras personas, puede ponerse en contacto con las asociaciones, fundaciones y organizaciones solidarias cerca de su casa, instituciones solidarias, puede ayudarnos a difundir nuestro logotipo y póster, puede hablar de nosotros en reuniones, conferencias, puede producir reportajes sobre asociaciones que usted conoces  y quiere dar a conocer, puede ayudarnos a comunicar mejor ...
+
 ![WhatsApp](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_whatsapp-1.png) (+34) 644 610 680
 
 ## Demostración
