@@ -5,16 +5,20 @@ _**¡Haga clic en el logo para acceder a la aplicación web de donativos!**_
 
 La actividad principal de la asociación española sin ánimo de lucro Micro Hucha Solidaria registrada bajo el numero 610557 es de poner a disposición de las asociaciones y fundaciones sin ánimo de lucro españolas una ayuda GRATUITA en forma de personas y medios tecnológicos para la captación de donativos #fundraising
 
-## 2. Redes sociales y web
+## 2. En twitter #YoQuieroAyudar
+[![#YoQuieroAyudar](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_yoquieroayudar.png)](https://twitter.com/hashtag/YoQuieroAyudar?src=hash&lang=es)
 
-- En twitter, somos [@YQuieroAyudar](https://twitter.com/YQuieroAyudar?lang=es)
-- En Facebook, somos [YQuieroAyudar](https://www.facebook.com/YQuieroAyudar/)
-- En LinkedIn, somos la [Asociación Micro Hucha Solidaria](https://www.linkedin.com/groups/8508381)
+
+## 3. Redes sociales y web
+
+- [![Twitter](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_twitter-1.png)](https://twitter.com/YQuieroAyudar?lang=es)
+- [![Facebook](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_facebook-1.png)](https://www.facebook.com/YQuieroAyudar/)
+- [![LinkedIn](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_linkedin-1.png)](https://www.linkedin.com/groups/8508381)
 - En Internet, somos la [Asociación Micro Hucha Solidaria](https://microhuchasolidaria.org/es/api/)
 
 ## 3. Voluntarios
 ¿Quieres ayudarnos? Bienvenido, bienvenida. ¡Contacta con nosotros!  
-_**WhatsApp: (+34) 644 610 680**_
+![WhatsApp](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_whatsapp-1.png)(+34) 644 610 680
 
 ## Demostración
 Haga clic en este enlace para acceder a la aplicación web de recaudación de donativos para organizaciones sin ánimo de lucro
