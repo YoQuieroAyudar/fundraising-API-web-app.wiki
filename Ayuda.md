@@ -18,7 +18,7 @@ La actividad principal de la asociación española sin ánimo de lucro Micro Huc
 
 ## 3. Voluntarios
 ¿Quieres ayudarnos? Bienvenido, bienvenida. ¡Contacta con nosotros!  
-![WhatsApp](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_whatsapp-1.png)(+34) 644 610 680
+![WhatsApp](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_whatsapp-1.png) (+34) 644 610 680
 
 ## Demostración
 Haga clic en este enlace para acceder a la aplicación web de recaudación de donativos para organizaciones sin ánimo de lucro
