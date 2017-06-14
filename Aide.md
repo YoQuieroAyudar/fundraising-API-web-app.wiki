@@ -1,5 +1,5 @@
 1. [Notre association](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#1-notre-association)
-2. Sur twitter #JeVaisAider
+2. [Sur twitter #JeVaisAider](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#Sur-twitter-#JeVaisAider)
 3. Sur les réseaux sociaux et le web
 4. Bénévoles
 5. Déclaration à la préfecture des Hauts-de-Seine
