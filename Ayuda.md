@@ -16,7 +16,7 @@ La actividad principal de la asociación española sin ánimo de lucro Micro Huc
 - [![LinkedIn](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_linkedin-1.png)](https://www.linkedin.com/groups/8508381)
 - En Internet, somos la [Asociación Micro Hucha Solidaria](https://microhuchasolidaria.org/es/api/)
 
-## 3. Voluntarios
+## 4. Voluntarios
 ¿Quieres ayudarnos? Bienvenido, bienvenida. ¡Contacta con nosotros!  
 ![WhatsApp](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_whatsapp-1.png) (+34) 644 610 680
 
