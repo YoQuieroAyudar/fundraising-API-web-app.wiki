@@ -12,7 +12,6 @@ Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider p
 ## 2. Sur twitter #JeVaisAider
 [![#JeVaisAider](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_jevaisaider.png)](https://twitter.com/hashtag/JeVaisAider?src=hash&lang=fr)
 
-
 ## 3. Sur les réseaux sociaux et le web
 
 - [![Twitter](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_twitter.png)](https://twitter.com/JeVaisAider?lang=fr)
