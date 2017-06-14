@@ -61,10 +61,13 @@ Taille de l´application web de dons: 300x500 px. Vous pouvez facilement la mett
 
 ## 11. Pour insérer notre application web Je Vais Aider
 Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou blog. Votre contribution aidera beaucoup les organismes de bienfaisance avec lesquels nous collaborons.
+
+- Méthode générale ou l´on arrive sur la page générale qui présente l´association avec un diaporama.
 ```
 <!-- Méthode générale-->
 <iframe style="min-height:505px" src="https://yoquieroayudar.github.io?lang=fr"></iframe>
 ```
+- Ou méthode inscription utilisateur pour aller directement vers l´inscription d´un utlisateur.
 ```
 <!-- Méthode inscription utilisateur-->
 <iframe style="min-height:505px" src="https://yoquieroayudar.github.io/?user-signup=true&lang=fr"></iframe>
