@@ -1,20 +1,20 @@
 1. [Notre association](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#1-notre-association)
 2. [Sur twitter #JeVaisAider](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#2-sur-twitter-jevaisaider)
-3. Sur les réseaux sociaux et le web
-4. Bénévoles
-5. Déclaration à la préfecture des Hauts-de-Seine
-6. Créer un compte comme utilisateur
-7. Créer un compte comme établissement solidaire
-8. Donnez en toute sécurité
-9. Demandez votre certificat fiscal
-10. Partenariat  éditorial
-11. Pour insérer notre application web Je Vais Aider
-12. Pour les organismes de bienfaisance
-13. Devise des dons
-14. Bulletin d’adhésion pour les organismes d’intérêt général
-15. Collaborez
-16. Collaborez pour la traduction
-17. Affiche de Je Vais Aider
+3. [Sur les réseaux sociaux et le web](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#3-sur-les-r%C3%A9seaux-sociaux-et-le-web)
+4. [Bénévoles](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#4-b%C3%A9n%C3%A9voles)
+5. [Déclaration à la préfecture des Hauts-de-Seine](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#5-d%C3%A9claration-%C3%A0-la-pr%C3%A9fecture-des-hauts-de-seine)
+6. [Créer un compte comme utilisateur](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#6-cr%C3%A9er-un-compte-comme-utilisateur)
+7. [Créer un compte comme établissement solidaire](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#7-cr%C3%A9er-un-compte-comme-%C3%A9tablissement-solidaire)
+8. [Donnez en toute sécurité](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#8-donnez-en-toute-s%C3%A9curit%C3%A9)
+9. [Demandez votre certificat fiscal](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#9-demandez-votre-certificat-fiscal)
+10. [Partenariat  éditorial](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#10-partenariat--editorial)
+11. [Pour insérer notre application web Je Vais Aider](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#11-pour-ins%C3%A9rer-notre-application-web-je-vais-aider)
+12. [Pour les organismes de bienfaisance](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#12-pour-les-organismes-de-bienfaisance)
+13. [Devise des dons](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#13-devise-des-dons)
+14.   [Bulletin d’adhésion pour les organismes d’intérêt général](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#14-bulletin-dadh%C3%A9sion-pour-les-organismes-dint%C3%A9r%C3%AAt-g%C3%A9n%C3%A9ral)
+15. [Collaborez  ](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#15-collaborez)
+16. [Collaborez pour la traduction](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#16-collaborez-pour-la-traduction)
+17. [Affiche de Je Vais Aider](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#17-affiche-de-je-vais-aider)
 
 ## 1. Notre association
 
