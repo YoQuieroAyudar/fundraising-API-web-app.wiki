@@ -9,7 +9,7 @@ Nous sommes l´**association française Je Vais Aider**, sans but lucratif, insc
 
 Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider pour [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr) et le [web.jevaisaider.org](http://web.jevaisaider.org/)
 
-## 2. Sur twitter
+## 2. Sur twitter #JeVaisAider
 [![#JeVaisAider](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_jevaisaider.png)](https://twitter.com/hashtag/JeVaisAider?src=hash&lang=fr)
 
 
