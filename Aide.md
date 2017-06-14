@@ -85,7 +85,7 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou bl
 <!-- Méthode générale-->
 <iframe style="min-height:505px" src="https://yoquieroayudar.github.io?lang=fr"></iframe>
 ```
-- Ou méthode inscription utilisateur pour aller directement vers l´inscription d´un utlisateur.
+- Ou méthode inscription utilisateur pour aller directement vers l´inscription d´un utilisateur.
 ```
 <!-- Méthode inscription utilisateur-->
 <iframe style="min-height:505px" src="https://yoquieroayudar.github.io/?user-signup=true&lang=fr"></iframe>
