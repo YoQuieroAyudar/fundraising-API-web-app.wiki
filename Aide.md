@@ -1,5 +1,5 @@
 _**Cliquez sur notre logo pour accéder à l´application web de dons!**_
-[![Logo Association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-JeVaisAider-XL.png)](https://web.jevaisaider.org?lang=fr)
+[![Logo Association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-JeVaisAider-XL.png)](https://web.jevaisaider.org?lang=fr&country=fr)
 
 1. [Notre association](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#1-notre-association)
 2. [Sur twitter #JeVaisAider](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#2-sur-twitter-jevaisaider)
@@ -25,7 +25,7 @@ Nous sommes l´**association française Je Vais Aider**, sans but lucratif, insc
 
 [Cliquez pour voir une démo ](https://drive.google.com/file/d/0BzLh5zOTzknaSU05dmljYmgtNWc/view)
 
-Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider pour [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr) et le [web.jevaisaider.org](https://web.jevaisaider.org?lang=fr)
+Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider pour [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr) et le [web.jevaisaider.org](https://web.jevaisaider.org?lang=fr&country=fr)
 
 ## 2. Sur twitter #JeVaisAider
 [![#JeVaisAider](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_jevaisaider.png)](https://twitter.com/hashtag/JeVaisAider?src=hash&lang=fr)
@@ -55,10 +55,10 @@ Date de la déclaration : 29 novembre 2016.
 [Lien vers le journal officiel](http://www.journal-officiel.gouv.fr/publications/assoc/pdf/2016/0051/JOAFE_PDF_Unitaire_20160051_01800.pdf)
 
 ## 6. Créer un compte comme utilisateur
-[Cliquez ici](https://web.jevaisaider.org?user-signup=true&lang=fr) pour créer un compte  comme utilisateur et validez votre compte dans votre email. Vous pourrez faire un micro-don de 2 jusqu´à 10 euros à un organisme solidaire de votre choix autant de fois que vous le désirez.
+[Cliquez ici](https://web.jevaisaider.org?user-signup=true&lang=fr&country=fr) pour créer un compte  comme utilisateur et validez votre compte dans votre email. Vous pourrez faire un micro-don de 2 jusqu´à 10 euros à un organisme solidaire de votre choix autant de fois que vous le désirez.
 
 ## 7. Créer un compte comme établissement solidaire
-[Cliquez ici](https://web.jevaisaider.org/?pos-signup=true&lang=fr) pour créer un compte  comme établissement solidaire pour aider notre association. L´application va vous demander de confirmer l´adresse de votre établissement pour pouvoir la positionner sur une carte puis vous devrez valider votre compte par email.
+[Cliquez ici](https://web.jevaisaider.org/?pos-signup=true&lang=fr&country=fr) pour créer un compte  comme établissement solidaire pour aider notre association. L´application va vous demander de confirmer l´adresse de votre établissement pour pouvoir la positionner sur une carte puis vous devrez valider votre compte par email.
 Un établissement solidaire aide notre association et paye un abonnement  mensuel de 10 euros + frais de gestion de carte bancaire + TVA et est présent dans la carte des établissements solidaires visible par tous les utilisateurs. Vous pouvez payer un abonnement de 1, 3 ou 6 mois et vous recevrez une facture par email.
 
 ## 8. Donnez en toute sécurité
@@ -83,12 +83,12 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou bl
 - Méthode générale ou l´on arrive sur la page générale qui présente l´association avec un diaporama.
 ```
 <!-- Méthode générale-->
-<iframe style="min-height:505px" src="https://web.jevaisaider.org?lang=fr"></iframe>
+<iframe style="min-height:505px" src="https://web.jevaisaider.org?lang=fr&country=fr"></iframe>
 ```
 - Ou méthode inscription utilisateur pour aller directement vers l´inscription d´un utilisateur.
 ```
 <!-- Méthode inscription utilisateur-->
-<iframe style="min-height:505px" src="https://web.jevaisaider.org?user-signup=true&lang=fr"></iframe>
+<iframe style="min-height:505px" src="https://web.jevaisaider.org?user-signup=true&lang=fr&country=fr"></iframe>
 ```
 
 ## 12. Pour les organismes de bienfaisance
