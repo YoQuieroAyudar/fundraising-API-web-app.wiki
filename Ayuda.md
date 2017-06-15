@@ -1,7 +1,7 @@
 ## 1. La asociación
 
 _**¡Haga clic en el logo para acceder a la aplicación web de donativos!**_
-[![Logo asociación Micro Hucha Solidaria](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-YoQuieroAyudar-XL.png)](http://web.microhuchasolidaria.org)
+[![Logo asociación Micro Hucha Solidaria](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-YoQuieroAyudar-XL.png)](https://web.microhuchasolidaria.org?lang=es)
 
 La actividad principal de la asociación española sin ánimo de lucro Micro Hucha Solidaria registrada bajo el numero 610557 es de poner a disposición de las asociaciones y fundaciones sin ánimo de lucro españolas una ayuda GRATUITA en forma de personas y medios tecnológicos para la captación de donativos #fundraising
 
@@ -23,10 +23,10 @@ Como voluntario, usted puede compartir esta página que informa sobre la activid
 ![WhatsApp](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_whatsapp-1.png) (+34) 644 610 680
 
 ## Darse de alta como usuario
-[Haga clic aquí](https://yoquieroayudar.github.io/?user-signup=true&lang=es#/) para dar de alta una cuenta de usuario y confirme su cuenta en su correo electrónico. Podrá donar a una organización solidaria de su elección.
+[Haga clic aquí](https://web.microhuchasolidaria.org/?user-signup=true&lang=es#/) para dar de alta una cuenta de usuario y confirme su cuenta en su correo electrónico. Podrá donar a una organización solidaria de su elección.
 
 ## Darse de alta como establecimiento
-[Haga clic aquí](https://yoquieroayudar.github.io/?pos-signup=true&lang=es#/) para dar de alta una cuenta de establecimiento solidario y confirme su cuenta en su correo electrónico para ayudar nuestra asociación. La aplicación le pedirá que confirme la dirección de su establecimiento con el fin de posicionarlo en un mapa visible por todos los usuarios. Un establecimiento solidario paga una cuota mensual de 10 euros + gastos de gestión de tarjeta + IVA. Usted puede pagar una suscripción de 1, 3 o 6 meses y recibirá una factura por correo electrónico.
+[Haga clic aquí](https://web.microhuchasolidaria.org/?pos-signup=true&lang=es#/) para dar de alta una cuenta de establecimiento solidario y confirme su cuenta en su correo electrónico para ayudar nuestra asociación. La aplicación le pedirá que confirme la dirección de su establecimiento con el fin de posicionarlo en un mapa visible por todos los usuarios. Un establecimiento solidario paga una cuota mensual de 10 euros + gastos de gestión de tarjeta + IVA. Usted puede pagar una suscripción de 1, 3 o 6 meses y recibirá una factura por correo electrónico.
 
 ## Dar de forma segura
 Todos los pagos son gestionados y asegurados por la empresa Mangopay. 59 boulevard Royal L-2449 Luxembourg. Mangopay es una entidad de dinero electrónico aprobada por el regulador del sector financiero (CSSF) desde 2012. Podemos activar el modo 3-D con el envío de un mensaje de texto, protocolo desarrollado por Visa y MasterCard con el fin de limitar los riesgos de fraude en Internet para ciertos pagos.
@@ -36,7 +36,7 @@ Todos los pagos son gestionados y asegurados por la empresa Mangopay. 59 bouleva
 
 ![](https://microhuchasolidaria.org/wp-content/uploads/2017/04/fundraising-widget-1-1.png)
 
-[web.microhuchasolidaria.org](http://web.microhuchasolidaria.org)
+[web.microhuchasolidaria.org](https://web.microhuchasolidaria.org&lang=es)
 
 ## Para insertar nuestra aplicación web
 Usted también puede poner esta aplicación en su página web o su blog y colaborar juntos en la recogida de donativos.
