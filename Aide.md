@@ -1,5 +1,5 @@
 _**Cliquez sur notre logo pour accéder à l´application web de dons!**_
-[![Logo Association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-JeVaisAider-XL.png)](http://web.jevaisaider.org)
+[![Logo Association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-JeVaisAider-XL.png)](https://web.jevaisaider.org?lang=fr)
 
 1. [Notre association](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#1-notre-association)
 2. [Sur twitter #JeVaisAider](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#2-sur-twitter-jevaisaider)
@@ -25,7 +25,7 @@ Nous sommes l´**association française Je Vais Aider**, sans but lucratif, insc
 
 [Cliquez pour voir une démo ](https://drive.google.com/file/d/0BzLh5zOTzknaSU05dmljYmgtNWc/view)
 
-Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider pour [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr) et le [web.jevaisaider.org](http://web.jevaisaider.org/)
+Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider pour [Android](https://play.google.com/store/apps/details?id=es.yoquieroayudar.app&hl=fr) et le [web.jevaisaider.org](https://web.jevaisaider.org?lang=fr)
 
 ## 2. Sur twitter #JeVaisAider
 [![#JeVaisAider](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_jevaisaider.png)](https://twitter.com/hashtag/JeVaisAider?src=hash&lang=fr)
@@ -55,10 +55,10 @@ Date de la déclaration : 29 novembre 2016.
 [Lien vers le journal officiel](http://www.journal-officiel.gouv.fr/publications/assoc/pdf/2016/0051/JOAFE_PDF_Unitaire_20160051_01800.pdf)
 
 ## 6. Créer un compte comme utilisateur
-[Cliquez ici](https://yoquieroayudar.github.io/?user-signup=true&lang=fr#/) pour créer un compte  comme utilisateur et validez votre compte dans votre email. Vous pourrez faire un micro-don de 2 jusqu´à 10 euros à un organisme solidaire de votre choix autant de fois que vous le désirez.
+[Cliquez ici](https://web.jevaisaider.org?user-signup=true&lang=fr) pour créer un compte  comme utilisateur et validez votre compte dans votre email. Vous pourrez faire un micro-don de 2 jusqu´à 10 euros à un organisme solidaire de votre choix autant de fois que vous le désirez.
 
 ## 7. Créer un compte comme établissement solidaire
-[Cliquez ici](https://yoquieroayudar.github.io/?pos-signup=true&lang=fr#/) pour créer un compte  comme établissement solidaire pour aider notre association. L´application va vous demander de confirmer l´adresse de votre établissement pour pouvoir la positionner sur une carte puis vous devrez valider votre compte par email.
+[Cliquez ici](https://web.jevaisaider.org/?pos-signup=true&lang=fr) pour créer un compte  comme établissement solidaire pour aider notre association. L´application va vous demander de confirmer l´adresse de votre établissement pour pouvoir la positionner sur une carte puis vous devrez valider votre compte par email.
 Un établissement solidaire aide notre association et paye un abonnement  mensuel de 10 euros + frais de gestion de carte bancaire + TVA et est présent dans la carte des établissements solidaires visible par tous les utilisateurs. Vous pouvez payer un abonnement de 1, 3 ou 6 mois et vous recevrez une facture par email.
 
 ## 8. Donnez en toute sécurité
@@ -70,7 +70,7 @@ Nous pouvons activer le mode 3D secure  avec l´envoi d´un SMS. Protocole déve
 En France, comme résident fiscal français, votre don à une association ou une fondation bénéficiaire peut faire l’objet d’une réduction d’impôt allant de 66 à 75 % du montant de votre don. Avec l´application pour mobile, vous pouvez demandez à l´organisme solidaire auquel vous avez fais un don votre certificat fiscal. C´est toujours elle qui va émettre le certificat fiscal.
 
 ## 10. Partenariat  editorial
-L´application web [web.jevaisaider.org](http://web.jevaisaider.org/) permet de réaliser des dons aux organismes de bienfaisance. Vous aussi, vous pouvez insérer cette application sur votre page web ou votre blog et collaborer ensemble à la collecte de dons. Vous serez notre partenaire de solidarité!  En tant que partenaire éditorial, vous pourrez utilisez notre logo et informer vos lecteur de l´avance des dons pour nos associations partenaires.
+L´application web [web.jevaisaider.org](https://web.jevaisaider.org&lang=fr) permet de réaliser des dons aux organismes de bienfaisance. Vous aussi, vous pouvez insérer cette application sur votre page web ou votre blog et collaborer ensemble à la collecte de dons. Vous serez notre partenaire de solidarité!  En tant que partenaire éditorial, vous pourrez utilisez notre logo et informer vos lecteur de l´avance des dons pour nos associations partenaires.
 
 Taille de l´application web de dons: 300x500 px. Vous pouvez facilement la mettre dans une colonne de droite.
 
