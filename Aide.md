@@ -1,3 +1,6 @@
+_**Cliquez sur notre logo pour accéder à l´application web de dons!**_
+[![Logo Association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-JeVaisAider-XL.png)](http://web.jevaisaider.org)
+
 1. [Notre association](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#1-notre-association)
 2. [Sur twitter #JeVaisAider](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#2-sur-twitter-jevaisaider)
 3. [Sur les réseaux sociaux et le web](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#3-sur-les-r%C3%A9seaux-sociaux-et-le-web)
@@ -17,9 +20,6 @@
 17. [Affiche de Je Vais Aider](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#17-affiche-de-je-vais-aider)
 
 ## 1. Notre association
-
-_**Cliquez sur notre logo pour accéder à l´application web de dons!**_
-[![Logo Association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-JeVaisAider-XL.png)](http://web.jevaisaider.org)
 
 Nous sommes l´**association française Je Vais Aider**, sans but lucratif, inscrite sous le numéro W922010775 qui collecte des micro-dons sans comission pour d'autres associations et fondations sans but lucratif. Nous voulons avec l´aide de nos partenaires editoriaux (Voir rubrique [Partenariat éditorial](#9-partenariat--editorial)) créer un grand élan de solidarité grâce aux micro-dons pour l´ensemble des associations et fondations à but non lucratif que nous fédérons.
 
