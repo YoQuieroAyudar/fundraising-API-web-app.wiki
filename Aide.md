@@ -83,12 +83,13 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou bl
 - Méthode générale ou l´on arrive sur la page générale qui présente l´association avec un diaporama.
 ```
 <!-- Méthode générale-->
-<iframe style="min-height:505px" src="https://web.jevaisaider.org?lang=fr&country=fr"></iframe>
+<iframe src="https://web.jevaisaider.org?lang=fr" style="min-height:505px; border:0px; padding:0px;"  frameborder="0" scrolling="no"></iframe>
+
 ```
 - Ou méthode inscription utilisateur pour aller directement vers l´inscription d´un utilisateur.
 ```
 <!-- Méthode inscription utilisateur-->
-<iframe style="min-height:505px" src="https://web.jevaisaider.org?user-signup=true&lang=fr&country=fr"></iframe>
+<iframe src="https://web.jevaisaider.org?user-signup=true&lang=fr" style="min-height:505px; border:0px; padding:0px;"  frameborder="0" scrolling="no"></iframe>
 ```
 
 ## 12. Pour les organismes de bienfaisance
