@@ -1,5 +1,5 @@
 _**Cliquez sur notre logo pour accéder à l´application web de dons!**_
-[![Logo Association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-JeVaisAider-XL.png)](https://web.jevaisaider.org?lang=fr&country=fr)
+[![Logo Association Je Vais Aider](https://microhuchasolidaria.org/wp-content/uploads/2017/04/Logo-JeVaisAider-XL.png)](https://web.jevaisaider.org?lang=fr)
 
 1. [Notre association](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#1-notre-association)
 2. [Sur twitter #JeVaisAider](/YoQuieroAyudar/fundraising-API-web-app/wiki/Aide#2-sur-twitter-jevaisaider)
