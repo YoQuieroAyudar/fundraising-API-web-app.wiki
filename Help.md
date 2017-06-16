@@ -53,6 +53,24 @@ Copy one of the following snippet and paste it as HTML into your web pages. Your
 <!-- Method One -->
 <iframe style="min-height:505px" src="https://web.iwanttohelp.org.uk?lang=en"></iframe>
 ```
+-----------
+## Charity Selection With URL ##
+
+1. If your charity's website want's to use our widget you can add the following code to your website.
+
+```
+<iframe style="min-height:505px" src="https://web.iwanttohelp.org.uk?lang=en&target=<YOUR_CHARITY_ID>"></iframe>
+```
+As soon as the user login to the Web App he/she will be directed to <YOUR_CHARITY_ID> page, which is convenient way for your users to donate to you without searching through the hundreds of Charities listed in IWantToHelp.
+
+2. This is also useful if you want to share the Web App url through social media, which helps you get more donations from those who like to help you.
+```
+https://web.iwanttohelp.org.uk?lang=en&target=<YOUR_CHARITY_ID>
+```
+
+**Note:** Please replace `<YOUR_CHARITY_ID>` with your charity's ID number in IWantToHelp.
+
+--------------
 
 ## For nonprofit charities ##
 
