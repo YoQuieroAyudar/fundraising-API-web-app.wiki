@@ -43,7 +43,7 @@ Usted también puede poner esta aplicación en su página web o su blog y colabo
 Copia el siguiente fragmento de código y pegar el código HTML en su página web o blog. Su contribución ayudará a muchas organizaciones benéficas con las que colaboramos.
 ```
 <!-- Method One -->
-<iframe style="min-height:505px" src="https://web.microhuchasolidaria.org?lang=es"></iframe>
+<iframe src="https://web.microhuchasolidaria.org?lang=es" style="min-height:505px; border:0px; padding:0px;"  frameborder="0" scrolling="no"></iframe>
 ```
 
 ## Para los organismos solidarios
