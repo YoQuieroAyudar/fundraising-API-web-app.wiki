@@ -113,19 +113,22 @@ Association  Je Vais Aider
 92300 Levallois -Perret – France
 
 info@jevaisaider.org
+Application Je Vais Aider: http://web.jevaisaider.org
 Tél. :  +33 1 84 19 17 87
 
 Le……,  à …………
 
 Monsieur le Président,
 
-Je soussignée Mr/Mme ………………. demeurant à……………….,  avec numéro de carte d´identité ………………….  déclare souhaiter recevoir les micro-dons des donateurs de  l´application JeVaisAider de l’association Je Vais Aider.
+Je soussignée Mr/Mme ...... demeurant à ........,  avec numéro de carte d´identité ........ déclare souhaiter recevoir les micro-dons des donateurs de  l´application de l’association Je Vais Aider.
 
-Que l´organisme que je représente, …………………… peut recevoir des dons au titre d´organisme d’intérêt général ou reconnu d’utilité publique et émettre un reçu fiscal au donateur si il/elle en fait la demande.
+Que l´organisme que je représente, ....... peut recevoir des dons au titre d´organisme d’intérêt général ou reconnu d’utilité publique et émettre/ne peut pas émettre un reçu fiscal au donateur si il/elle en fait la demande. (Choisir votre cas).
 
-- Que le numéro IBAN du compte bancaire de notre organisme pour recevoir les dons (International Bank Account Number (IBAN) ) est: ………………………………………
-- Que le code BIC du compte bancaire de notre organisme est (Bank Identifier Code) est: ………………………………………
-- Que le compte email pour être informé des dons et des demandes de reçus fiscaux est : …………………………………..
+- Que le numéro IBAN du compte bancaire de notre organisme pour recevoir les dons (International Bank Account Number (IBAN) ) est: .............
+- Que le code BIC (Bank Identifier Code) du compte bancaire de notre organisme est  est: ................
+- Que le compte email pour être informé des dons est : ..............
+- Compte Facebook de notre organisme: ....................
+- Compte twitter de notre organisme:  ....................
 
 À ce titre, je prends connaissance qu´un exemplaire des statuts de l´association Je Vais Aider sont en ligne sur le site web : https://jevaisaider.org/fr/status/
 
