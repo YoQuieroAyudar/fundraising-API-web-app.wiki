@@ -37,6 +37,7 @@ Aujourdh´ui, nous avons environ 2.500 utilisateurs entre l´app Je Vais Aider p
 - [![LinkedIn](https://microhuchasolidaria.org/wp-content/uploads/2017/06/button_linkedin.png)](https://www.linkedin.com/groups/8527508)
 - Site Internet [Association Je Vais Aider ](https://jevaisaider.org/fr/api-2/)
 - Sur Carenews [[SOCIAL TECH] JE VAIS AIDER, APPLICATION SOLIDAIRE DE COLLECTE DE MICRODONS](http://www.carenews.com/fr/news/8018-social-tech-je-vais-aider-application-solidaire-de-collecte-de-microdons)
+- Guide utilisateur [Guide utilisateur Je Vais Aider](http://slides.com/yoquieroayudar-es/guide-utilisateur-jevaisaider#/)
 
 ## 4. Bénévoles
 Vous aussi, vous pouvez nous aider comme bénévole. Contactez-nous !  
