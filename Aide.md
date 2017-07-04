@@ -89,7 +89,7 @@ Copiez l'extrait de codes suivant et collez-le en HTML dans votre page web ou bl
 ```
 
 ```
-<!-- Méthode compact-->
+<!-- Méthode compacte-->
 <iframe style="min-height:300px" src="https://web.jevaisaider.org?height=300&lang=fr&country=fr"></iframe>
 ```
 
